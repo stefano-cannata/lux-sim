@@ -1,0 +1,3834 @@
+{
+ "source": {
+  "dir": "results/bench-2026-11-18-m3max-v4",
+  "calibration": "results/bench-2026-11-18-m3max-v4/calibration.json"
+ },
+ "frameMs": 8.300000000000182,
+ "targetSps": 120,
+ "model": {
+  "fits": {
+   "c": {
+    "a": 0.015967632906245477,
+    "bPerMegacell": 5.077597539479357,
+    "r2": 0.9998763810952951,
+    "maxRelResidual": 0.020062970137949332
+   },
+   "s": {
+    "a": 0.010775488372412712,
+    "bPerMegacell": 0.8667089567984301,
+    "r2": 0.9999593644398047,
+    "maxRelResidual": 0.017385927665506284
+   },
+   "p": {
+    "a": -0.018200591919051934,
+    "bPerMegacell": 0.12285825634694758,
+    "r2": 0.996494641683356,
+    "maxRelResidual": 0.473655916744793
+   },
+   "rMain": {
+    "a": 1.1812411179035722,
+    "bPerMegacell": 4.79465997968436,
+    "r2": 0.9999093288603998,
+    "maxRelResidual": 0.024747014552820468
+   },
+   "rWorker": {
+    "a": 1.103662261856071,
+    "bPerMegacell": 5.025088716083244,
+    "r2": 0.9934390547813113,
+    "maxRelResidual": 0.10554232246119155
+   }
+  },
+  "curve": [
+   {
+    "n": 512,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 32.22101537611424,
+     "w-transfer/worker": 17.67625637140312,
+     "w-transfer/main": 14.628794781707693,
+     "w-offscreen/worker": 32.11797530387653
+    }
+   },
+   {
+    "n": 520,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 33.00450469118316,
+     "w-transfer/worker": 18.228323316304788,
+     "w-transfer/main": 14.866303058461337,
+     "w-offscreen/worker": 32.9128791368317
+    }
+   },
+   {
+    "n": 528,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 33.80014112741592,
+     "w-transfer/worker": 18.788949438646792,
+     "w-transfer/main": 15.10749363407938,
+     "w-offscreen/worker": 33.72010706022028
+    }
+   },
+   {
+    "n": 536,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 34.607924684812545,
+     "w-transfer/worker": 19.358134738429133,
+     "w-transfer/main": 15.352366508561818,
+     "w-offscreen/worker": 34.53965907404226
+    }
+   },
+   {
+    "n": 544,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 35.427855363373034,
+     "w-transfer/worker": 19.935879215651806,
+     "w-transfer/main": 15.600921681908655,
+     "w-offscreen/worker": 35.37153517829766
+    }
+   },
+   {
+    "n": 552,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 36.25993316309739,
+     "w-transfer/worker": 20.522182870314822,
+     "w-transfer/main": 15.853159154119892,
+     "w-offscreen/worker": 36.21573537298649
+    }
+   },
+   {
+    "n": 560,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 37.10415808398559,
+     "w-transfer/worker": 21.11704570241817,
+     "w-transfer/main": 16.109078925195526,
+     "w-offscreen/worker": 37.07225965810873
+    }
+   },
+   {
+    "n": 568,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 37.96053012603765,
+     "w-transfer/worker": 21.720467711961852,
+     "w-transfer/main": 16.368680995135556,
+     "w-offscreen/worker": 37.94110803366437
+    }
+   },
+   {
+    "n": 576,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 38.829049289253575,
+     "w-transfer/worker": 22.332448898945874,
+     "w-transfer/main": 16.631965363939983,
+     "w-offscreen/worker": 38.82228049965343
+    }
+   },
+   {
+    "n": 584,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 39.70971557363336,
+     "w-transfer/worker": 22.952989263370227,
+     "w-transfer/main": 16.89893203160881,
+     "w-offscreen/worker": 39.7157770560759
+    }
+   },
+   {
+    "n": 592,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 40.602528979177,
+     "w-transfer/worker": 23.58208880523492,
+     "w-transfer/main": 17.16958099814203,
+     "w-offscreen/worker": 40.62159770293179
+    }
+   },
+   {
+    "n": 600,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 41.5074895058845,
+     "w-transfer/worker": 24.219747524539947,
+     "w-transfer/main": 17.44391226353965,
+     "w-offscreen/worker": 41.53974244022108
+    }
+   },
+   {
+    "n": 608,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 42.42459715375586,
+     "w-transfer/worker": 24.86596542128531,
+     "w-transfer/main": 17.721925827801666,
+     "w-offscreen/worker": 42.470211267943796
+    }
+   },
+   {
+    "n": 616,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 43.35385192279109,
+     "w-transfer/worker": 25.520742495471016,
+     "w-transfer/main": 18.00362169092808,
+     "w-offscreen/worker": 43.413004186099926
+    }
+   },
+   {
+    "n": 624,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 44.29525381299016,
+     "w-transfer/worker": 26.184078747097043,
+     "w-transfer/main": 18.2889998529189,
+     "w-offscreen/worker": 44.368121194689465
+    }
+   },
+   {
+    "n": 632,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 45.24880282435309,
+     "w-transfer/worker": 26.85597417616342,
+     "w-transfer/main": 18.578060313774106,
+     "w-offscreen/worker": 45.335562293712414
+    }
+   },
+   {
+    "n": 640,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 46.21449895687989,
+     "w-transfer/worker": 27.53642878267012,
+     "w-transfer/main": 18.870803073493718,
+     "w-offscreen/worker": 46.31532748316879
+    }
+   },
+   {
+    "n": 648,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 47.19234221057056,
+     "w-transfer/worker": 28.225442566617176,
+     "w-transfer/main": 19.167228132077724,
+     "w-offscreen/worker": 47.30741676305856
+    }
+   },
+   {
+    "n": 656,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 48.18233258542507,
+     "w-transfer/worker": 28.923015528004555,
+     "w-transfer/main": 19.467335489526125,
+     "w-offscreen/worker": 48.31183013338176
+    }
+   },
+   {
+    "n": 664,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 49.18447008144344,
+     "w-transfer/worker": 29.62914766683226,
+     "w-transfer/main": 19.771125145838926,
+     "w-offscreen/worker": 49.32856759413836
+    }
+   },
+   {
+    "n": 672,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 50.19875469862567,
+     "w-transfer/worker": 30.343838983100312,
+     "w-transfer/main": 20.078597101016125,
+     "w-offscreen/worker": 50.35762914532838
+    }
+   },
+   {
+    "n": 680,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 51.22518643697176,
+     "w-transfer/worker": 31.0670894768087,
+     "w-transfer/main": 20.389751355057722,
+     "w-offscreen/worker": 51.39901478695182
+    }
+   },
+   {
+    "n": 688,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 52.26376529648171,
+     "w-transfer/worker": 31.798899147957428,
+     "w-transfer/main": 20.704587907963713,
+     "w-offscreen/worker": 52.45272451900867
+    }
+   },
+   {
+    "n": 696,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 53.314491277155525,
+     "w-transfer/worker": 32.539267996546485,
+     "w-transfer/main": 21.023106759734105,
+     "w-offscreen/worker": 53.51875834149894
+    }
+   },
+   {
+    "n": 704,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 54.37736437899319,
+     "w-transfer/worker": 33.28819602257588,
+     "w-transfer/main": 21.345307910368895,
+     "w-offscreen/worker": 54.5971162544226
+    }
+   },
+   {
+    "n": 712,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 55.45238460199473,
+     "w-transfer/worker": 34.04568322604561,
+     "w-transfer/main": 21.671191359868082,
+     "w-offscreen/worker": 55.6877982577797
+    }
+   },
+   {
+    "n": 720,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 56.53955194616011,
+     "w-transfer/worker": 34.81172960695568,
+     "w-transfer/main": 22.000757108231664,
+     "w-offscreen/worker": 56.79080435157018
+    }
+   },
+   {
+    "n": 728,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 57.63886641148936,
+     "w-transfer/worker": 35.58633516530608,
+     "w-transfer/main": 22.33400515545965,
+     "w-offscreen/worker": 57.9061345357941
+    }
+   },
+   {
+    "n": 736,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 58.75032799798246,
+     "w-transfer/worker": 36.369499901096816,
+     "w-transfer/main": 22.670935501552027,
+     "w-offscreen/worker": 59.03378881045144
+    }
+   },
+   {
+    "n": 744,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 59.87393670563942,
+     "w-transfer/worker": 37.16122381432789,
+     "w-transfer/main": 23.0115481465088,
+     "w-offscreen/worker": 60.17376717554216
+    }
+   },
+   {
+    "n": 752,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 61.009692534460235,
+     "w-transfer/worker": 37.9615069049993,
+     "w-transfer/main": 23.355843090329977,
+     "w-offscreen/worker": 61.32606963106632
+    }
+   },
+   {
+    "n": 760,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 62.15759548444494,
+     "w-transfer/worker": 38.77034917311106,
+     "w-transfer/main": 23.70382033301555,
+     "w-offscreen/worker": 62.49069617702389
+    }
+   },
+   {
+    "n": 768,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 63.31764555559348,
+     "w-transfer/worker": 39.58775061866314,
+     "w-transfer/main": 24.055479874565517,
+     "w-offscreen/worker": 63.667646813414876
+    }
+   },
+   {
+    "n": 776,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 64.48984274790588,
+     "w-transfer/worker": 40.413711241655555,
+     "w-transfer/main": 24.41082171497989,
+     "w-offscreen/worker": 64.85692154023927
+    }
+   },
+   {
+    "n": 784,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 65.67418706138213,
+     "w-transfer/worker": 41.24823104208831,
+     "w-transfer/main": 24.769845854258648,
+     "w-offscreen/worker": 66.05852035749709
+    }
+   },
+   {
+    "n": 792,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 66.87067849602226,
+     "w-transfer/worker": 42.091310019961405,
+     "w-transfer/main": 25.132552292401815,
+     "w-offscreen/worker": 67.2724432651883
+    }
+   },
+   {
+    "n": 800,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 68.07931705182622,
+     "w-transfer/worker": 42.94294817527483,
+     "w-transfer/main": 25.49894102940937,
+     "w-offscreen/worker": 68.49869026331294
+    }
+   },
+   {
+    "n": 808,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 69.30010272879406,
+     "w-transfer/worker": 43.80314550802858,
+     "w-transfer/main": 25.869012065281332,
+     "w-offscreen/worker": 69.73726135187098
+    }
+   },
+   {
+    "n": 816,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 70.53303552692576,
+     "w-transfer/worker": 44.67190201822268,
+     "w-transfer/main": 26.24276540001769,
+     "w-offscreen/worker": 70.98815653086244
+    }
+   },
+   {
+    "n": 824,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 71.77811544622132,
+     "w-transfer/worker": 45.54921770585712,
+     "w-transfer/main": 26.62020103361844,
+     "w-offscreen/worker": 72.25137580028732
+    }
+   },
+   {
+    "n": 832,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 73.03534248668073,
+     "w-transfer/worker": 46.43509257093189,
+     "w-transfer/main": 27.001318966083595,
+     "w-offscreen/worker": 73.52691916014562
+    }
+   },
+   {
+    "n": 840,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 74.30471664830401,
+     "w-transfer/worker": 47.329526613447,
+     "w-transfer/main": 27.386119197413137,
+     "w-offscreen/worker": 74.81478661043732
+    }
+   },
+   {
+    "n": 848,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 75.58623793109115,
+     "w-transfer/worker": 48.23251983340244,
+     "w-transfer/main": 27.774601727607084,
+     "w-offscreen/worker": 76.11497815116243
+    }
+   },
+   {
+    "n": 856,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 76.87990633504212,
+     "w-transfer/worker": 49.144072230798216,
+     "w-transfer/main": 28.166766556665426,
+     "w-offscreen/worker": 77.42749378232095
+    }
+   },
+   {
+    "n": 864,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 78.18572186015699,
+     "w-transfer/worker": 50.06418380563433,
+     "w-transfer/main": 28.56261368458817,
+     "w-offscreen/worker": 78.75233350391291
+    }
+   },
+   {
+    "n": 872,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 79.50368450643569,
+     "w-transfer/worker": 50.992854557910775,
+     "w-transfer/main": 28.962143111375312,
+     "w-offscreen/worker": 80.08949731593825
+    }
+   },
+   {
+    "n": 880,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 80.83379427387827,
+     "w-transfer/worker": 51.93008448762756,
+     "w-transfer/main": 29.365354837026846,
+     "w-offscreen/worker": 81.43898521839702
+    }
+   },
+   {
+    "n": 888,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 82.17605116248468,
+     "w-transfer/worker": 52.87587359478467,
+     "w-transfer/main": 29.772248861542774,
+     "w-offscreen/worker": 82.80079721128921
+    }
+   },
+   {
+    "n": 896,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 83.53045517225499,
+     "w-transfer/worker": 53.830221879382144,
+     "w-transfer/main": 30.182825184923104,
+     "w-offscreen/worker": 84.17493329461482
+    }
+   },
+   {
+    "n": 904,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 84.89700630318912,
+     "w-transfer/worker": 54.79312934141994,
+     "w-transfer/main": 30.597083807167834,
+     "w-offscreen/worker": 85.56139346837382
+    }
+   },
+   {
+    "n": 912,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 86.27570455528713,
+     "w-transfer/worker": 55.76459598089807,
+     "w-transfer/main": 31.015024728276963,
+     "w-offscreen/worker": 86.96017773256624
+    }
+   },
+   {
+    "n": 920,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 87.66654992854899,
+     "w-transfer/worker": 56.74462179781652,
+     "w-transfer/main": 31.436647948250485,
+     "w-offscreen/worker": 88.37128608719206
+    }
+   },
+   {
+    "n": 928,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 89.0695424229747,
+     "w-transfer/worker": 57.73320679217534,
+     "w-transfer/main": 31.8619534670884,
+     "w-offscreen/worker": 89.79471853225132
+    }
+   },
+   {
+    "n": 936,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 90.48468203856429,
+     "w-transfer/worker": 58.730350963974466,
+     "w-transfer/main": 32.290941284790726,
+     "w-offscreen/worker": 91.23047506774398
+    }
+   },
+   {
+    "n": 944,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 91.91196877531772,
+     "w-transfer/worker": 59.736054313213934,
+     "w-transfer/main": 32.723611401357445,
+     "w-offscreen/worker": 92.67855569367005
+    }
+   },
+   {
+    "n": 952,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 93.35140263323504,
+     "w-transfer/worker": 60.750316839893756,
+     "w-transfer/main": 33.15996381678856,
+     "w-offscreen/worker": 94.13896041002955
+    }
+   },
+   {
+    "n": 960,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 94.8029836123162,
+     "w-transfer/worker": 61.7731385440139,
+     "w-transfer/main": 33.59999853108407,
+     "w-offscreen/worker": 95.61168921682244
+    }
+   },
+   {
+    "n": 968,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 96.26671171256122,
+     "w-transfer/worker": 62.804519425574384,
+     "w-transfer/main": 34.04371554424398,
+     "w-offscreen/worker": 97.09674211404878
+    }
+   },
+   {
+    "n": 976,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 120
+    },
+    "demandPct": {
+     "main-direct/main": 97.7425869339701,
+     "w-transfer/worker": 63.844459484575204,
+     "w-transfer/main": 34.49111485626829,
+     "w-offscreen/worker": 98.59411910170851
+    }
+   },
+   {
+    "n": 984,
+    "sps": {
+     "main-direct": 120,
+     "w-transfer": 120,
+     "w-offscreen": 119.87554499364937
+    },
+    "demandPct": {
+     "main-direct/main": 99.23060927654282,
+     "w-transfer/worker": 64.89295872101636,
+     "w-transfer/main": 34.94219646715699,
+     "w-offscreen/worker": 100.10382017980166
+    }
+   },
+   {
+    "n": 992,
+    "sps": {
+     "main-direct": 119.12942747062804,
+     "w-transfer": 120,
+     "w-offscreen": 118.08019858402491
+    },
+    "demandPct": {
+     "main-direct/main": 100.73077874027942,
+     "w-transfer/worker": 65.95001713489783,
+     "w-transfer/main": 35.39696037691009,
+     "w-offscreen/worker": 101.6258453483282
+    }
+   },
+   {
+    "n": 1000,
+    "sps": {
+     "main-direct": 117.3673387120617,
+     "w-transfer": 120,
+     "w-offscreen": 116.3239372093256
+    },
+    "demandPct": {
+     "main-direct/main": 102.24309532517987,
+     "w-transfer/worker": 67.01563472621964,
+     "w-transfer/main": 35.85540658552759,
+     "w-offscreen/worker": 103.16019460728816
+    }
+   },
+   {
+    "n": 1008,
+    "sps": {
+     "main-direct": 115.64307874281619,
+     "w-transfer": 120,
+     "w-offscreen": 114.60566278197281
+    },
+    "demandPct": {
+     "main-direct/main": 103.76755903124419,
+     "w-transfer/worker": 68.08981149498183,
+     "w-transfer/main": 36.31753509300949,
+     "w-offscreen/worker": 104.70686795668158
+    }
+   },
+   {
+    "n": 1016,
+    "sps": {
+     "main-direct": 113.95560134159803,
+     "w-transfer": 120,
+     "w-offscreen": 112.92431445624204
+    },
+    "demandPct": {
+     "main-direct/main": 105.30416985847236,
+     "w-transfer/worker": 69.17254744118432,
+     "w-transfer/main": 36.78334589935578,
+     "w-offscreen/worker": 106.26586539650835
+    }
+   },
+   {
+    "n": 1024,
+    "sps": {
+     "main-direct": 112.3038951416463,
+     "w-transfer": 120,
+     "w-offscreen": 111.27886716990413
+    },
+    "demandPct": {
+     "main-direct/main": 106.85292780686441,
+     "w-transfer/worker": 70.26384256482714,
+     "w-transfer/main": 37.25283900456648,
+     "w-offscreen/worker": 107.83718692676857
+    }
+   },
+   {
+    "n": 1032,
+    "sps": {
+     "main-direct": 110.68698229384312,
+     "w-transfer": 120,
+     "w-offscreen": 109.66833024958845
+    },
+    "demandPct": {
+     "main-direct/main": 108.41383287642029,
+     "w-transfer/worker": 71.36369686591033,
+     "w-transfer/main": 37.72601440864156,
+     "w-offscreen/worker": 109.4208325474622
+    }
+   },
+   {
+    "n": 1040,
+    "sps": {
+     "main-direct": 109.10391718680603,
+     "w-transfer": 120,
+     "w-offscreen": 108.09174607685634
+    },
+    "demandPct": {
+     "main-direct/main": 109.98688506714004,
+     "w-transfer/worker": 72.47211034443383,
+     "w-transfer/main": 38.20287211158105,
+     "w-offscreen/worker": 111.01680225858922
+    }
+   },
+   {
+    "n": 1048,
+    "sps": {
+     "main-direct": 107.55378522135135,
+     "w-transfer": 120,
+     "w-offscreen": 106.54818881212016
+    },
+    "demandPct": {
+     "main-direct/main": 111.57208437902366,
+     "w-transfer/worker": 73.58908300039766,
+     "w-transfer/main": 38.68341211338494,
+     "w-offscreen/worker": 112.62509606014969
+    }
+   },
+   {
+    "n": 1056,
+    "sps": {
+     "main-direct": 106.03570163684195,
+     "w-transfer": 120,
+     "w-offscreen": 105.03676317368621
+    },
+    "demandPct": {
+     "main-direct/main": 113.16943081207111,
+     "w-transfer/worker": 74.71461483380185,
+     "w-transfer/main": 39.16763441405322,
+     "w-offscreen/worker": 114.24571395214355
+    }
+   },
+   {
+    "n": 1064,
+    "sps": {
+     "main-direct": 104.54881038704987,
+     "w-transfer": 120,
+     "w-offscreen": 103.55660326933395
+    },
+    "demandPct": {
+     "main-direct/main": 114.77892436628242,
+     "w-transfer/worker": 75.84870584464633,
+     "w-transfer/main": 39.6555390135859,
+     "w-offscreen/worker": 115.87865593457082
+    }
+   },
+   {
+    "n": 1072,
+    "sps": {
+     "main-direct": 103.0922830632774,
+     "w-transfer": 120,
+     "w-offscreen": 102.10687147797186
+    },
+    "demandPct": {
+     "main-direct/main": 116.40056504165764,
+     "w-transfer/worker": 76.99135603293121,
+     "w-transfer/main": 40.147125911982975,
+     "w-offscreen/worker": 117.52392200743152
+    }
+   },
+   {
+    "n": 1080,
+    "sps": {
+     "main-direct": 101.6653178625869,
+     "w-transfer": 120,
+     "w-offscreen": 100.686757379032
+    },
+    "demandPct": {
+     "main-direct/main": 118.03435283819667,
+     "w-transfer/worker": 78.14256539865637,
+     "w-transfer/main": 40.642395109244454,
+     "w-offscreen/worker": 119.18151217072561
+    }
+   },
+   {
+    "n": 1088,
+    "sps": {
+     "main-direct": 100.26713859909204,
+     "w-transfer": 120,
+     "w-offscreen": 99.29547672738032
+    },
+    "demandPct": {
+     "main-direct/main": 119.68028775589957,
+     "w-transfer/worker": 79.3023339418219,
+     "w-transfer/main": 41.14134660537032,
+     "w-offscreen/worker": 120.85142642445312
+    }
+   },
+   {
+    "n": 1096,
+    "sps": {
+     "main-direct": 98.89699375636076,
+     "w-transfer": 120,
+     "w-offscreen": 97.93227047163037
+    },
+    "demandPct": {
+     "main-direct/main": 121.33836979476635,
+     "w-transfer/worker": 80.47066166242777,
+     "w-transfer/main": 41.643980400360604,
+     "w-offscreen/worker": 122.53366476861406
+    }
+   },
+   {
+    "n": 1104,
+    "sps": {
+     "main-direct": 97.55415557907251,
+     "w-transfer": 120,
+     "w-offscreen": 96.59640381385141
+    },
+    "demandPct": {
+     "main-direct/main": 123.00859895479695,
+     "w-transfer/worker": 81.64754856047395,
+     "w-transfer/main": 42.15029649421526,
+     "w-offscreen/worker": 124.22822720320842
+    }
+   },
+   {
+    "n": 1112,
+    "sps": {
+     "main-direct": 96.23791920216097,
+     "w-transfer": 120,
+     "w-offscreen": 95.28716530876055
+    },
+    "demandPct": {
+     "main-direct/main": 124.69097523599143,
+     "w-transfer/worker": 82.83299463596047,
+     "w-transfer/main": 42.66029488693434,
+     "w-offscreen/worker": 125.93511372823616
+    }
+   },
+   {
+    "n": 1120,
+    "sps": {
+     "main-direct": 94.94760181575751,
+     "w-transfer": 120,
+     "w-offscreen": 94.0038660005839
+    },
+    "demandPct": {
+     "main-direct/main": 126.38549863834979,
+     "w-transfer/worker": 84.02699988888736,
+     "w-transfer/main": 43.1739755785178,
+     "w-offscreen/worker": 127.65432434369737
+    }
+   },
+   {
+    "n": 1128,
+    "sps": {
+     "main-direct": 93.68254186433069,
+     "w-transfer": 120,
+     "w-offscreen": 92.74583859585888
+    },
+    "demandPct": {
+     "main-direct/main": 128.092169161872,
+     "w-transfer/worker": 85.22956431925454,
+     "w-transfer/main": 43.69133856896566,
+     "w-offscreen/worker": 129.38585904959191
+    }
+   },
+   {
+    "n": 1136,
+    "sps": {
+     "main-direct": 92.44209827849302,
+     "w-transfer": 120,
+     "w-offscreen": 91.51243667053598
+    },
+    "demandPct": {
+     "main-direct/main": 129.81098680655805,
+     "w-transfer/worker": 86.44068792706207,
+     "w-transfer/main": 44.212383858277924,
+     "w-offscreen/worker": 131.1297178459199
+    }
+   },
+   {
+    "n": 1144,
+    "sps": {
+     "main-direct": 91.2256497380194,
+     "w-transfer": 120,
+     "w-offscreen": 90.30303390981776
+    },
+    "demandPct": {
+     "main-direct/main": 131.54195157240798,
+     "w-transfer/worker": 87.66037071230996,
+     "w-transfer/main": 44.73711144645458,
+     "w-offscreen/worker": 132.88590073268134
+    }
+   },
+   {
+    "n": 1152,
+    "sps": {
+     "main-direct": 90.03259396468955,
+     "w-transfer": 120,
+     "w-offscreen": 89.11702337924929
+    },
+    "demandPct": {
+     "main-direct/main": 133.28506345942176,
+     "w-transfer/worker": 88.88861267499817,
+     "w-transfer/main": 45.26552133349563,
+     "w-offscreen/worker": 134.65440770987618
+    }
+   },
+   {
+    "n": 1160,
+    "sps": {
+     "main-direct": 88.86234704363355,
+     "w-transfer": 120,
+     "w-offscreen": 87.95381682564675
+    },
+    "demandPct": {
+     "main-direct/main": 135.0403224675994,
+     "w-transfer/worker": 90.12541381512672,
+     "w-transfer/main": 45.79761351940108,
+     "w-offscreen/worker": 136.43523877750442
+    }
+   },
+   {
+    "n": 1168,
+    "sps": {
+     "main-direct": 87.71434277192091,
+     "w-transfer": 120,
+     "w-offscreen": 86.81284400651934
+    },
+    "demandPct": {
+     "main-direct/main": 136.80772859694088,
+     "w-transfer/worker": 91.37077413269559,
+     "w-transfer/main": 46.33338800417093,
+     "w-offscreen/worker": 138.22839393556606
+    }
+   },
+   {
+    "n": 1176,
+    "sps": {
+     "main-direct": 86.5880320331943,
+     "w-transfer": 120,
+     "w-offscreen": 85.6935520467048
+    },
+    "demandPct": {
+     "main-direct/main": 138.58728184744623,
+     "w-transfer/worker": 92.6246936277048,
+     "w-transfer/main": 46.87284478780517,
+     "w-offscreen/worker": 140.03387318406112
+    }
+   },
+   {
+    "n": 1184,
+    "sps": {
+     "main-direct": 85.48288219720371,
+     "w-transfer": 120,
+     "w-offscreen": 84.59540482100108
+    },
+    "demandPct": {
+     "main-direct/main": 140.37898221911547,
+     "w-transfer/worker": 93.88717230015436,
+     "w-transfer/main": 47.41598387030382,
+     "w-offscreen/worker": 141.8516765229896
+    }
+   },
+   {
+    "n": 1192,
+    "sps": {
+     "main-direct": 84.39837654315276,
+     "w-transfer": 120,
+     "w-offscreen": 83.51788236163503
+    },
+    "demandPct": {
+     "main-direct/main": 142.18282971194853,
+     "w-transfer/worker": 95.15821015004425,
+     "w-transfer/main": 47.96280525166686,
+     "w-offscreen/worker": 143.68180395235152
+    }
+   },
+   {
+    "n": 1200,
+    "sps": {
+     "main-direct": 83.3340137058179,
+     "w-transfer": 120,
+     "w-offscreen": 82.4604802894648
+    },
+    "demandPct": {
+     "main-direct/main": 143.99882432594546,
+     "w-transfer/worker": 96.43780717737447,
+     "w-transfer/main": 48.5133089318943,
+     "w-offscreen/worker": 145.5242554721468
+    }
+   },
+   {
+    "n": 1208,
+    "sps": {
+     "main-direct": 82.28930714345117,
+     "w-transfer": 120,
+     "w-offscreen": 81.42270926786568
+    },
+    "demandPct": {
+     "main-direct/main": 145.82696606110625,
+     "w-transfer/worker": 97.72596338214503,
+     "w-transfer/main": 49.06749491098614,
+     "w-offscreen/worker": 147.37903108237552
+    }
+   },
+   {
+    "n": 1216,
+    "sps": {
+     "main-direct": 81.26378462652319,
+     "w-transfer": 120,
+     "w-offscreen": 80.40409447829948
+    },
+    "demandPct": {
+     "main-direct/main": 147.66725491743088,
+     "w-transfer/worker": 99.02267876435592,
+     "w-transfer/main": 49.62536318894237,
+     "w-offscreen/worker": 149.24613078303764
+    }
+   },
+   {
+    "n": 1224,
+    "sps": {
+     "main-direct": 80.25698774640627,
+     "w-transfer": 119.60774243292131,
+     "w-offscreen": 79.40417511661481
+    },
+    "demandPct": {
+     "main-direct/main": 149.5196908949194,
+     "w-transfer/worker": 100.32795332400715,
+     "w-transfer/main": 50.18691376576301,
+     "w-offscreen/worker": 151.1255545741332
+    }
+   },
+   {
+    "n": 1232,
+    "sps": {
+     "main-direct": 79.2684714431405,
+     "w-transfer": 118.06167863603758,
+     "w-offscreen": 78.42250390917123
+    },
+    "demandPct": {
+     "main-direct/main": 151.38427399357178,
+     "w-transfer/worker": 101.64178706109873,
+     "w-transfer/main": 50.752146641448036,
+     "w-offscreen/worker": 153.01730245566216
+    }
+   },
+   {
+    "n": 1240,
+    "sps": {
+     "main-direct": 78.29780355146434,
+     "w-transfer": 116.54538503429193,
+     "w-offscreen": 77.45864664792337
+    },
+    "demandPct": {
+     "main-direct/main": 153.26100421338796,
+     "w-transfer/worker": 102.96417997563063,
+     "w-transfer/main": 51.32106181599746,
+     "w-offscreen/worker": 154.9213744276245
+    }
+   },
+   {
+    "n": 1248,
+    "sps": {
+     "main-direct": 77.34456436433001,
+     "w-transfer": 115.05810254137022,
+     "w-offscreen": 76.5121817436417
+    },
+    "demandPct": {
+     "main-direct/main": 155.14988155436805,
+     "w-transfer/worker": 104.29513206760285,
+     "w-transfer/main": 51.89365928941128,
+     "w-offscreen/worker": 156.83777049002032
+    }
+   },
+   {
+    "n": 1256,
+    "sps": {
+     "main-direct": 76.40834621315933,
+     "w-transfer": 113.59909610065468,
+     "w-offscreen": 75.58269979648537
+    },
+    "demandPct": {
+     "main-direct/main": 157.05090601651204,
+     "w-transfer/worker": 105.63464333701545,
+     "w-transfer/main": 52.4699390616895,
+     "w-offscreen/worker": 158.76649064284953
+    }
+   },
+   {
+    "n": 1264,
+    "sps": {
+     "main-direct": 75.48875306413,
+     "w-transfer": 112.16765377856258,
+     "w-offscreen": 74.66980318317982
+    },
+    "demandPct": {
+     "main-direct/main": 158.96407759981986,
+     "w-transfer/worker": 106.98271378386838,
+     "w-transfer/main": 53.04990113283213,
+     "w-offscreen/worker": 160.70753488611211
+    }
+   },
+   {
+    "n": 1272,
+    "sps": {
+     "main-direct": 74.58540012981524,
+     "w-transfer": 110.7630858975281,
+     "w-offscreen": 73.77310566008642
+    },
+    "demandPct": {
+     "main-direct/main": 160.88939630429152,
+     "w-transfer/worker": 108.33934340816161,
+     "w-transfer/main": 53.633545502839155,
+     "w-offscreen/worker": 162.66090321980818
+    }
+   },
+   {
+    "n": 1280,
+    "sps": {
+     "main-direct": 73.6979134955303,
+     "w-transfer": 109.38472420665973,
+     "w-offscreen": 72.89223198148484
+    },
+    "demandPct": {
+     "main-direct/main": 162.82686212992698,
+     "w-transfer/worker": 109.70453220989516,
+     "w-transfer/main": 54.22087217171057,
+     "w-offscreen/worker": 164.62659564393758
+    }
+   },
+   {
+    "n": 1288,
+    "sps": {
+     "main-direct": 72.82592975976898,
+     "w-transfer": 108.03192108821368,
+     "w-offscreen": 72.02681753242052
+    },
+    "demandPct": {
+     "main-direct/main": 164.7764750767264,
+     "w-transfer/worker": 111.07828018906908,
+     "w-transfer/main": 54.81188113944638,
+     "w-offscreen/worker": 166.60461215850043
+    }
+   },
+   {
+    "n": 1296,
+    "sps": {
+     "main-direct": 71.96909568814146,
+     "w-transfer": 106.70404879812861,
+     "w-offscreen": 71.17650797549959
+    },
+    "demandPct": {
+     "main-direct/main": 166.73823514468964,
+     "w-transfer/worker": 112.46058734568335,
+     "w-transfer/main": 55.406572406046585,
+     "w-offscreen/worker": 168.5949527634967
+    }
+   },
+   {
+    "n": 1304,
+    "sps": {
+     "main-direct": 71.12706788025129,
+     "w-transfer": 105.40049873896014,
+     "w-offscreen": 70.34095891104198
+    },
+    "demandPct": {
+     "main-direct/main": 168.71214233381676,
+     "w-transfer/worker": 113.85145367973796,
+     "w-transfer/main": 56.00494597151119,
+     "w-offscreen/worker": 170.59761745892644
+    }
+   },
+   {
+    "n": 1312,
+    "sps": {
+     "main-direct": 70.29951244897482,
+     "w-transfer": 104.12068076364697,
+     "w-offscreen": 69.51983555003089
+    },
+    "demandPct": {
+     "main-direct/main": 170.69819664410767,
+     "w-transfer/worker": 115.25087919123287,
+     "w-transfer/main": 56.607001835840194,
+     "w-offscreen/worker": 172.61260624478948
+    }
+   },
+   {
+    "n": 1320,
+    "sps": {
+     "main-direct": 69.48610471163073,
+     "w-transfer": 102.86402250862301,
+     "w-offscreen": 68.71281239932229
+    },
+    "demandPct": {
+     "main-direct/main": 172.6963980755625,
+     "w-transfer/worker": 116.65886388016811,
+     "w-transfer/main": 57.212739999033595,
+     "w-offscreen/worker": 174.639919121086
+    }
+   },
+   {
+    "n": 1328,
+    "sps": {
+     "main-direct": 68.6865288925501,
+     "w-transfer": 101.6299687548719,
+     "w-offscreen": 67.91957295860297
+    },
+    "demandPct": {
+     "main-direct/main": 174.7067466281812,
+     "w-transfer/worker": 118.07540774654373,
+     "w-transfer/main": 57.822160461091414,
+     "w-offscreen/worker": 176.67955608781594
+    }
+   },
+   {
+    "n": 1336,
+    "sps": {
+     "main-direct": 67.90047783657965,
+     "w-transfer": 100.41798081559386,
+     "w-offscreen": 67.13980942860861
+    },
+    "demandPct": {
+     "main-direct/main": 176.7292423019637,
+     "w-transfer/worker": 119.50051079035964,
+     "w-transfer/main": 58.43526322201359,
+     "w-offscreen/worker": 178.73151714497925
+    }
+   },
+   {
+    "n": 1344,
+    "sps": {
+     "main-direct": 67.12765273307106,
+     "w-transfer": 99.22753594922568,
+     "w-offscreen": 66.37322243013578
+    },
+    "demandPct": {
+     "main-direct/main": 178.76388509691014,
+     "w-transfer/worker": 120.93417301161594,
+     "w-transfer/main": 59.052048281800204,
+     "w-offscreen/worker": 180.795802292576
+    }
+   },
+   {
+    "n": 1352,
+    "sps": {
+     "main-direct": 66.36776284993054,
+     "w-transfer": 98.0581267966232,
+     "w-offscreen": 65.61952073340291
+    },
+    "demandPct": {
+     "main-direct/main": 180.81067501302041,
+     "w-transfer/worker": 122.37639441031256,
+     "w-transfer/main": 59.672515640451195,
+     "w-offscreen/worker": 182.87241153060617
+    }
+   },
+   {
+    "n": 1360,
+    "sps": {
+     "main-direct": 65.62052527731973,
+     "w-transfer": 96.90926084127472,
+     "w-offscreen": 64.87842099733506
+    },
+    "demandPct": {
+     "main-direct/main": 182.86961205029448,
+     "w-transfer/worker": 123.82717498644945,
+     "w-transfer/main": 60.296665297966584,
+     "w-offscreen/worker": 184.96134485906973
+    }
+   },
+   {
+    "n": 1368,
+    "sps": {
+     "main-direct": 64.88566468061879,
+     "w-transfer": 95.78045989147641,
+     "w-offscreen": 64.14964751836678
+    },
+    "demandPct": {
+     "main-direct/main": 184.94069620873248,
+     "w-transfer/worker": 125.28651474002677,
+     "w-transfer/main": 60.92449725434637,
+     "w-offscreen/worker": 187.06260227796673
+    }
+   },
+   {
+    "n": 1376,
+    "sps": {
+     "main-direct": 64.16291306227919,
+     "w-transfer": 94.67125958345436,
+     "w-offscreen": 63.432931988375266
+    },
+    "demandPct": {
+     "main-direct/main": 187.02392748833432,
+     "w-transfer/worker": 126.75441367104438,
+     "w-transfer/main": 61.556011509590554,
+     "w-offscreen/worker": 189.17618378729713
+    }
+   },
+   {
+    "n": 1384,
+    "sps": {
+     "main-direct": 63.452009532209416,
+     "w-transfer": 93.58120890447067,
+     "w-offscreen": 62.72801326137341
+    },
+    "demandPct": {
+     "main-direct/main": 189.11930588909996,
+     "w-transfer/worker": 128.2308717795023,
+     "w-transfer/main": 62.191208063699136,
+     "w-offscreen/worker": 191.3020893870609
+    }
+   },
+   {
+    "n": 1392,
+    "sps": {
+     "main-direct": 62.75270008635339,
+     "w-transfer": 92.50986973500059,
+     "w-offscreen": 62.03463712860873
+    },
+    "demandPct": {
+     "main-direct/main": 191.22683141102954,
+     "w-transfer/worker": 129.71588906540063,
+     "w-transfer/main": 62.830086916672116,
+     "w-offscreen/worker": 193.44031907725818
+    }
+   },
+   {
+    "n": 1400,
+    "sps": {
+     "main-direct": 62.06473739313575,
+     "w-transfer": 91.45681640911494,
+     "w-offscreen": 61.35255610173019
+    },
+    "demandPct": {
+     "main-direct/main": 193.34650405412296,
+     "w-transfer/worker": 131.20946552873926,
+     "w-transfer/main": 63.472648068509514,
+     "w-offscreen/worker": 195.59087285788883
+    }
+   },
+   {
+    "n": 1408,
+    "sps": {
+     "main-direct": 61.38788058746224,
+     "w-transfer": 90.42163529224462,
+     "w-offscreen": 60.68152920369917
+    },
+    "demandPct": {
+     "main-direct/main": 195.4783238183802,
+     "w-transfer/worker": 132.7116011695182,
+     "w-transfer/main": 64.11889151921127,
+     "w-offscreen/worker": 197.75375072895287
+    }
+   },
+   {
+    "n": 1416,
+    "sps": {
+     "main-direct": 60.7218950719772,
+     "w-transfer": 89.40392437554723,
+     "w-offscreen": 60.021321767135845
+    },
+    "demandPct": {
+     "main-direct/main": 197.62229070380135,
+     "w-transfer/worker": 134.22229598773748,
+     "w-transfer/main": 64.76881726877747,
+     "w-offscreen/worker": 199.92895269045033
+    }
+   },
+   {
+    "n": 1424,
+    "sps": {
+     "main-direct": 60.06655232529308,
+     "w-transfer": 88.4032928861336,
+     "w-offscreen": 59.37170523980514
+    },
+    "demandPct": {
+     "main-direct/main": 199.77840471038635,
+     "w-transfer/worker": 135.7415499833971,
+     "w-transfer/main": 65.42242531720802,
+     "w-offscreen/worker": 202.11647874238125
+    }
+   },
+   {
+    "n": 1432,
+    "sps": {
+     "main-direct": 59.42162971691877,
+     "w-transfer": 87.4193609124501,
+     "w-offscreen": 58.73245699695974
+    },
+    "demandPct": {
+     "main-direct/main": 201.94666583813517,
+     "w-transfer/worker": 137.2693631564971,
+     "w-transfer/main": 66.079715664503,
+     "w-offscreen/worker": 204.3163288847455
+    }
+   },
+   {
+    "n": 1440,
+    "sps": {
+     "main-direct": 58.78691032862561,
+     "w-transfer": 86.45175904414701,
+     "w-offscreen": 58.1033601602697
+    },
+    "demandPct": {
+     "main-direct/main": 204.1270740870479,
+     "w-transfer/worker": 138.80573550703738,
+     "w-transfer/main": 66.74068831066236,
+     "w-offscreen/worker": 206.52850311754324
+    }
+   },
+   {
+    "n": 1448,
+    "sps": {
+     "main-direct": 58.16218278200105,
+     "w-transfer": 85.50012802579666,
+     "w-offscreen": 57.484203423080075
+    },
+    "demandPct": {
+     "main-direct/main": 206.31962945712445,
+     "w-transfer/worker": 140.350667035018,
+     "w-transfer/main": 67.40534325568612,
+     "w-offscreen/worker": 208.7530014407743
+    }
+   },
+   {
+    "n": 1456,
+    "sps": {
+     "main-direct": 57.54724107195059,
+     "w-transfer": 84.56411842385582,
+     "w-offscreen": 56.87478088174886
+    },
+    "demandPct": {
+     "main-direct/main": 208.52433194836485,
+     "w-transfer/worker": 141.90415774043902,
+     "w-transfer/main": 68.0736804995743,
+     "w-offscreen/worker": 210.98982385443892
+    }
+   },
+   {
+    "n": 1464,
+    "sps": {
+     "main-direct": 56.9418844059185,
+     "w-transfer": 83.64339030629735,
+     "w-offscreen": 56.27489187282878
+    },
+    "demandPct": {
+     "main-direct/main": 210.74118156076912,
+     "w-transfer/worker": 143.4662076233003,
+     "w-transfer/main": 68.74570004232685,
+     "w-offscreen/worker": 213.2389703585368
+    }
+   },
+   {
+    "n": 1472,
+    "sps": {
+     "main-direct": 56.34591704860807,
+     "w-transfer": 82.73761293436287,
+     "w-offscreen": 55.684340815865745
+    },
+    "demandPct": {
+     "main-direct/main": 212.97017829433725,
+     "w-transfer/worker": 145.03681668360193,
+     "w-transfer/main": 69.4214018839438,
+     "w-offscreen/worker": 215.50044095306816
+    }
+   },
+   {
+    "n": 1480,
+    "sps": {
+     "main-direct": 55.759148171990795,
+     "w-transfer": 81.84646446591564,
+     "w-offscreen": 55.102937061597345
+    },
+    "demandPct": {
+     "main-direct/main": 215.2113221490693,
+     "w-transfer/worker": 146.61598492134394,
+     "w-transfer/main": 70.10078602442516,
+     "w-offscreen/worker": 217.774235638033
+    }
+   },
+   {
+    "n": 1488,
+    "sps": {
+     "main-direct": 55.18139171040326,
+     "w-transfer": 80.9696316698977,
+     "w-offscreen": 54.530494745343354
+    },
+    "demandPct": {
+     "main-direct/main": 217.46461312496513,
+     "w-transfer/worker": 148.20371233652622,
+     "w-transfer/main": 70.7838524637709,
+     "w-offscreen/worker": 220.06035441343116
+    }
+   },
+   {
+    "n": 1496,
+    "sps": {
+     "main-direct": 54.61246622053839,
+     "w-transfer": 80.10680965141833,
+     "w-offscreen": 53.966832645389225
+    },
+    "demandPct": {
+     "main-direct/main": 219.7300512220248,
+     "w-transfer/worker": 149.79999892914887,
+     "w-transfer/main": 71.47060120198105,
+     "w-offscreen/worker": 222.35879727926272
+    }
+   },
+   {
+    "n": 1504,
+    "sps": {
+     "main-direct": 54.05219474614651,
+     "w-transfer": 79.25770158702501,
+     "w-offscreen": 53.41177404617229
+    },
+    "demandPct": {
+     "main-direct/main": 222.00763644024838,
+     "w-transfer/worker": 151.40484469921188,
+     "w-transfer/main": 72.1610322390556,
+     "w-offscreen/worker": 224.66956423552773
+    }
+   },
+   {
+    "n": 1512,
+    "sps": {
+     "main-direct": 53.50040468726839,
+     "w-transfer": 78.42201846972702,
+     "w-offscreen": 52.86514660608763
+    },
+    "demandPct": {
+     "main-direct/main": 224.29736877963586,
+     "w-transfer/worker": 153.01824964671522,
+     "w-transfer/main": 72.85514557499457,
+     "w-offscreen/worker": 226.99265528222622
+    }
+   },
+   {
+    "n": 1520,
+    "sps": {
+     "main-direct": 52.95692767383069,
+     "w-transfer": 77.59947886336444,
+     "w-offscreen": 52.32678222973901
+    },
+    "demandPct": {
+     "main-direct/main": 226.59924824018717,
+     "w-transfer/worker": 154.6402137716589,
+     "w-transfer/main": 73.55294120979791,
+     "w-offscreen/worker": 229.32807041935808
+    }
+   },
+   {
+    "n": 1528,
+    "sps": {
+     "main-direct": 52.4215994434406,
+     "w-transfer": 76.78980866593251,
+     "w-offscreen": 51.79651694446711
+    },
+    "demandPct": {
+     "main-direct/main": 228.91327482190235,
+     "w-transfer/worker": 156.27073707404287,
+     "w-transfer/main": 74.25441914346564,
+     "w-offscreen/worker": 231.67580964692334
+    }
+   },
+   {
+    "n": 1536,
+    "sps": {
+     "main-direct": 51.89425972322361,
+     "w-transfer": 75.9927408814908,
+     "w-offscreen": 51.27419078099449
+    },
+    "demandPct": {
+     "main-direct/main": 231.23944852478135,
+     "w-transfer/worker": 157.9098195538672,
+     "w-transfer/main": 74.95957937599778,
+     "w-offscreen/worker": 234.03587296492196
+    }
+   },
+   {
+    "n": 1544,
+    "sps": {
+     "main-direct": 51.37475211555447,
+     "w-transfer": 75.20801540030266,
+     "w-offscreen": 50.759647658033096
+    },
+    "demandPct": {
+     "main-direct/main": 233.57776934882418,
+     "w-transfer/worker": 159.55746121113185,
+     "w-transfer/main": 75.66842190739432,
+     "w-offscreen/worker": 236.408260373354
+    }
+   },
+   {
+    "n": 1552,
+    "sps": {
+     "main-direct": 50.86292398753747,
+     "w-transfer": 74.43537878686803,
+     "w-offscreen": 50.25273527070686
+    },
+    "demandPct": {
+     "main-direct/main": 235.928237294031,
+     "w-transfer/worker": 161.21366204583688,
+     "w-transfer/main": 76.38094673765525,
+     "w-offscreen/worker": 238.79297187221954
+    }
+   },
+   {
+    "n": 1560,
+    "sps": {
+     "main-direct": 50.35862636409841,
+     "w-transfer": 73.67458407552711,
+     "w-offscreen": 49.753304982647684
+    },
+    "demandPct": {
+     "main-direct/main": 238.29085236040154,
+     "w-transfer/worker": 162.87842205798225,
+     "w-transfer/main": 77.09715386678059,
+     "w-offscreen/worker": 241.19000746151852
+    }
+   },
+   {
+    "n": 1568,
+    "sps": {
+     "main-direct": 49.86171382455564,
+     "w-transfer": 72.9253905733274,
+     "w-offscreen": 49.26121172162904
+    },
+    "demandPct": {
+     "main-direct/main": 240.665614547936,
+     "w-transfer/worker": 164.55174124756792,
+     "w-transfer/main": 77.81704329477031,
+     "w-offscreen/worker": 243.59936714125078
+    }
+   },
+   {
+    "n": 1576,
+    "sps": {
+     "main-direct": 49.37204440254345,
+     "w-transfer": 72.18756366986128,
+     "w-offscreen": 48.77631387860698
+    },
+    "demandPct": {
+     "main-direct/main": 243.0525238566343,
+     "w-transfer/worker": 166.23361961459392,
+     "w-transfer/main": 78.54061502162443,
+     "w-offscreen/worker": 246.02105091141652
+    }
+   },
+   {
+    "n": 1584,
+    "sps": {
+     "main-direct": 48.889479489165794,
+     "w-transfer": 71.46087465379313,
+     "w-offscreen": 48.29847321004357
+    },
+    "demandPct": {
+     "main-direct/main": 245.4515802864965,
+     "w-transfer/worker": 167.92405715906028,
+     "w-transfer/main": 79.26786904734296,
+     "w-offscreen/worker": 248.45505877201566
+    }
+   },
+   {
+    "n": 1592,
+    "sps": {
+     "main-direct": 48.41388373926344,
+     "w-transfer": 70.74510053580927,
+     "w-offscreen": 47.827554743392895
+    },
+    "demandPct": {
+     "main-direct/main": 247.86278383752247,
+     "w-transfer/worker": 169.62305388096692,
+     "w-transfer/main": 79.99880537192587,
+     "w-offscreen/worker": 250.90139072304822
+    }
+   },
+   {
+    "n": 1600,
+    "sps": {
+     "main-direct": 47.945124980682216,
+     "w-transfer": 70.04002387773448,
+     "w-offscreen": 47.36342668563451
+    },
+    "demandPct": {
+     "main-direct/main": 250.28613450971238,
+     "w-transfer/worker": 171.33060978031398,
+     "w-transfer/main": 80.73342399537319,
+     "w-offscreen/worker": 253.3600467645142
+    }
+   },
+   {
+    "n": 1608,
+    "sps": {
+     "main-direct": 47.48307412643445,
+     "w-transfer": 69.34543262757137,
+     "w-offscreen": 46.905960334743995
+    },
+    "demandPct": {
+     "main-direct/main": 252.7216323030661,
+     "w-transfer/worker": 173.0467248571013,
+     "w-transfer/main": 81.47172491768491,
+     "w-offscreen/worker": 255.83102689641356
+    }
+   },
+   {
+    "n": 1616,
+    "sps": {
+     "main-direct": 47.027605089650194,
+     "w-transfer": 68.66111996022889,
+     "w-offscreen": 46.455029993994536
+    },
+    "demandPct": {
+     "main-direct/main": 255.16927721758367,
+     "w-transfer/worker": 174.771399111329,
+     "w-transfer/main": 82.21370813886102,
+     "w-offscreen/worker": 258.3143311187464
+    }
+   },
+   {
+    "n": 1624,
+    "sps": {
+     "main-direct": 46.578594701218535,
+     "w-transfer": 67.98688412371706,
+     "w-offscreen": 46.01051288898782
+    },
+    "demandPct": {
+     "main-direct/main": 257.6290692532652,
+     "w-transfer/worker": 176.50463254299706,
+     "w-transfer/main": 82.95937365890154,
+     "w-offscreen/worker": 260.80995943151265
+    }
+   },
+   {
+    "n": 1632,
+    "sps": {
+     "main-direct": 46.13592263002369,
+     "w-transfer": 67.32252829059476,
+     "w-offscreen": 45.5722890873164
+    },
+    "demandPct": {
+     "main-direct/main": 260.10100841011047,
+     "w-transfer/worker": 178.24642515210542,
+     "w-transfer/main": 83.70872147780645,
+     "w-offscreen/worker": 263.3179118347123
+    }
+   },
+   {
+    "n": 1640,
+    "sps": {
+     "main-direct": 45.69947130568385,
+     "w-transfer": 66.66786041446622,
+     "w-offscreen": 45.14024142076388
+    },
+    "demandPct": {
+     "main-direct/main": 262.5850946881196,
+     "w-transfer/worker": 179.99677693865405,
+     "w-transfer/main": 84.46175159557575,
+     "w-offscreen/worker": 265.83818832834527
+    }
+   },
+   {
+    "n": 1648,
+    "sps": {
+     "main-direct": 45.26912584370459,
+     "w-transfer": 66.02269309133128,
+     "w-offscreen": 44.7142554099524
+    },
+    "demandPct": {
+     "main-direct/main": 265.0813280872927,
+     "w-transfer/worker": 181.75568790264316,
+     "w-transfer/main": 85.21846401220947,
+     "w-offscreen/worker": 268.3707889124118
+    }
+   },
+   {
+    "n": 1656,
+    "sps": {
+     "main-direct": 44.84477397296232,
+     "w-transfer": 65.3868434256032,
+     "w-offscreen": 44.29421919135125
+    },
+    "demandPct": {
+     "main-direct/main": 267.5897086076296,
+     "w-transfer/worker": 183.5231580440725,
+     "w-transfer/main": 85.97885872770755,
+     "w-offscreen/worker": 270.91571358691164
+    }
+   },
+   {
+    "n": 1664,
+    "sps": {
+     "main-direct": 44.426305965435745,
+     "w-transfer": 64.76013290061447,
+     "w-offscreen": 43.88002344656301
+    },
+    "demandPct": {
+     "main-direct/main": 270.1102362491304,
+     "w-transfer/worker": 185.29918736294226,
+     "w-transfer/main": 86.74293574207007,
+     "w-offscreen/worker": 273.47296235184496
+    }
+   },
+   {
+    "n": 1672,
+    "sps": {
+     "main-direct": 44.01361456810759,
+     "w-transfer": 64.14238725344038,
+     "w-offscreen": 43.47156133380744
+    },
+    "demandPct": {
+     "main-direct/main": 272.642911011795,
+     "w-transfer/worker": 187.08377585925226,
+     "w-transfer/main": 87.51069505529695,
+     "w-offscreen/worker": 276.0425352072116
+    }
+   },
+   {
+    "n": 1680,
+    "sps": {
+     "main-direct": 43.60659493696074,
+     "w-transfer": 63.533436353876375,
+     "w-offscreen": 43.068728421526146
+    },
+    "demandPct": {
+     "main-direct/main": 275.1877328956235,
+     "w-transfer/worker": 188.87692353300267,
+     "w-transfer/main": 88.28213666738824,
+     "w-offscreen/worker": 278.62443215301175
+    }
+   },
+   {
+    "n": 1688,
+    "sps": {
+     "main-direct": 43.20514457299679,
+     "w-transfer": 62.9331140874125,
+     "w-offscreen": 42.67142262403425
+    },
+    "demandPct": {
+     "main-direct/main": 277.7447019006158,
+     "w-transfer/worker": 190.67863038419335,
+     "w-transfer/main": 89.05726057834394,
+     "w-offscreen/worker": 281.21865318924523
+    }
+   },
+   {
+    "n": 1696,
+    "sps": {
+     "main-direct": 42.80916326020686,
+     "w-transfer": 62.34125824205467,
+     "w-offscreen": 42.27954413914784
+    },
+    "demandPct": {
+     "main-direct/main": 280.313818026772,
+     "w-transfer/worker": 192.48889641282443,
+     "w-transfer/main": 89.83606678816403,
+     "w-offscreen/worker": 283.8251983159122
+    }
+   },
+   {
+    "n": 1704,
+    "sps": {
+     "main-direct": 42.41855300542824,
+     "w-transfer": 61.75771039884933,
+     "w-offscreen": 41.89299538771913
+    },
+    "demandPct": {
+     "main-direct/main": 282.895081274092,
+     "w-transfer/worker": 194.30772161889578,
+     "w-transfer/main": 90.61855529684851,
+     "w-offscreen/worker": 286.4440675330125
+    }
+   },
+   {
+    "n": 1712,
+    "sps": {
+     "main-direct": 42.0332179800217,
+     "w-transfer": 61.18231582597306,
+     "w-offscreen": 41.511680955013276
+    },
+    "demandPct": {
+     "main-direct/main": 285.488491642576,
+     "w-transfer/worker": 196.13510600240753,
+     "w-transfer/main": 91.40472610439741,
+     "w-offscreen/worker": 289.07526084054626
+    }
+   },
+   {
+    "n": 1720,
+    "sps": {
+     "main-direct": 41.65306446330822,
+     "w-transfer": 60.61492337625591,
+     "w-offscreen": 41.1355075338641
+    },
+    "demandPct": {
+     "main-direct/main": 288.0940491322237,
+     "w-transfer/worker": 197.97104956335957,
+     "w-transfer/main": 92.19457921081067,
+     "w-offscreen/worker": 291.71877823851344
+    }
+   },
+   {
+    "n": 1728,
+    "sps": {
+     "main-direct": 41.278000787704606,
+     "w-transfer": 60.05538538801109,
+     "w-offscreen": 40.76438386954752
+    },
+    "demandPct": {
+     "main-direct/main": 290.71175374303533,
+     "w-transfer/worker": 199.81555230175198,
+     "w-transfer/main": 92.98811461608838,
+     "w-offscreen/worker": 294.37461972691403
+    }
+   },
+   {
+    "n": 1736,
+    "sps": {
+     "main-direct": 40.90793728550127,
+     "w-transfer": 59.5035575890502,
+     "w-offscreen": 40.39822070631449
+    },
+    "demandPct": {
+     "main-direct/main": 293.34160547501085,
+     "w-transfer/worker": 201.6686142175847,
+     "w-transfer/main": 93.78533232023045,
+     "w-offscreen/worker": 297.042785305748
+    }
+   },
+   {
+    "n": 1744,
+    "sps": {
+     "main-direct": 40.54278623722643,
+     "w-transfer": 58.95929900376739,
+     "w-offscreen": 40.03693073552697
+    },
+    "demandPct": {
+     "main-direct/main": 295.9836043281502,
+     "w-transfer/worker": 203.5302353108578,
+     "w-transfer/main": 94.58623232323694,
+     "w-offscreen/worker": 299.72327497501544
+    }
+   },
+   {
+    "n": 1752,
+    "sps": {
+     "main-direct": 40.18246182154358,
+     "w-transfer": 58.422471863180874,
+     "w-offscreen": 39.68042854534294
+    },
+    "demandPct": {
+     "main-direct/main": 298.63775030245336,
+     "w-transfer/worker": 205.40041558157117,
+     "w-transfer/main": 95.3908146251078,
+     "w-offscreen/worker": 302.4160887347163
+    }
+   },
+   {
+    "n": 1760,
+    "sps": {
+     "main-direct": 39.82688006663113,
+     "w-transfer": 57.892941517824774,
+     "w-offscreen": 39.328630571898096
+    },
+    "demandPct": {
+     "main-direct/main": 301.3040433979205,
+     "w-transfer/worker": 207.27915502972496,
+     "w-transfer/main": 96.19907922584308,
+     "w-offscreen/worker": 305.1212265848506
+    }
+   },
+   {
+    "n": 1768,
+    "sps": {
+     "main-direct": 39.47595880299456,
+     "w-transfer": 57.37057635338862,
+     "w-offscreen": 38.98145505193432
+    },
+    "demandPct": {
+     "main-direct/main": 303.98248361455137,
+     "w-transfer/worker": 209.166453655319,
+     "w-transfer/main": 97.01102612544273,
+     "w-offscreen/worker": 307.8386885254182
+    }
+   },
+   {
+    "n": 1776,
+    "sps": {
+     "main-direct": 39.12961761766385,
+     "w-transfer": 56.85524770900572,
+     "w-offscreen": 38.63882197682632
+    },
+    "demandPct": {
+     "main-direct/main": 306.67307095234617,
+     "w-transfer/worker": 211.0623114583534,
+     "w-transfer/main": 97.8266553239068,
+     "w-offscreen/worker": 310.5684745564193
+    }
+   },
+   {
+    "n": 1784,
+    "sps": {
+     "main-direct": 38.787777809730144,
+     "w-transfer": 56.34682979809608,
+     "w-offscreen": 38.300653047960104
+    },
+    "demandPct": {
+     "main-direct/main": 309.37580541130484,
+     "w-transfer/worker": 212.96672843882817,
+     "w-transfer/main": 98.64596682123525,
+     "w-offscreen/worker": 313.31058467785374
+    }
+   },
+   {
+    "n": 1792,
+    "sps": {
+     "main-direct": 38.4503623471777,
+     "w-transfer": 55.84519963167276,
+     "w-offscreen": 37.966871633418315
+    },
+    "demandPct": {
+     "main-direct/main": 312.09068699142733,
+     "w-transfer/worker": 214.87970459674324,
+     "w-transfer/main": 99.46896061742811,
+     "w-offscreen/worker": 316.0650188897217
+    }
+   },
+   {
+    "n": 1800,
+    "sps": {
+     "main-direct": 38.117295824968515,
+     "w-transfer": 55.35023694402465,
+     "w-offscreen": 37.63740272592952
+    },
+    "demandPct": {
+     "main-direct/main": 314.8177156927137,
+     "w-transfer/worker": 216.80123993209864,
+     "w-transfer/main": 100.29563671248538,
+     "w-offscreen/worker": 318.83177719202297
+    }
+   },
+   {
+    "n": 1808,
+    "sps": {
+     "main-direct": 37.78850442433865,
+     "w-transfer": 54.86182412069173,
+     "w-offscreen": 37.31217290203941
+    },
+    "demandPct": {
+     "main-direct/main": 317.556891515164,
+     "w-transfer/worker": 218.73133444489446,
+     "w-transfer/main": 101.12599510640706,
+     "w-offscreen/worker": 321.6108595847578
+    }
+   },
+   {
+    "n": 1816,
+    "sps": {
+     "main-direct": 37.46391587326692,
+     "w-transfer": 54.37984612865263,
+     "w-offscreen": 36.99111028246438
+    },
+    "demandPct": {
+     "main-direct/main": 320.308214458778,
+     "w-transfer/worker": 220.6699881351305,
+     "w-transfer/main": 101.96003579919311,
+     "w-offscreen/worker": 324.40226606792584
+    }
+   },
+   {
+    "n": 1824,
+    "sps": {
+     "main-direct": 37.143459408077746,
+     "w-transfer": 53.90419044864684,
+     "w-offscreen": 36.674144493588464
+    },
+    "demandPct": {
+     "main-direct/main": 323.071684523556,
+     "w-transfer/worker": 222.61720100280695,
+     "w-transfer/main": 102.79775879084355,
+     "w-offscreen/worker": 327.2059966415274
+    }
+   },
+   {
+    "n": 1832,
+    "sps": {
+     "main-direct": 36.827065736141485,
+     "w-transfer": 53.4347470095576,
+     "w-offscreen": 36.36120663006662
+    },
+    "demandPct": {
+     "main-direct/main": 325.8473017094977,
+     "w-transfer/worker": 224.57297304792365,
+     "w-transfer/main": 103.63916408135839,
+     "w-offscreen/worker": 330.0220513055623
+    }
+   },
+   {
+    "n": 1840,
+    "sps": {
+     "main-direct": 36.514666999637015,
+     "w-transfer": 52.97140812478395,
+     "w-offscreen": 36.052229218498404
+    },
+    "demandPct": {
+     "main-direct/main": 328.6350660166034,
+     "w-transfer/worker": 226.53730427048077,
+     "w-transfer/main": 104.48425167073763,
+     "w-offscreen/worker": 332.8504300600307
+    }
+   },
+   {
+    "n": 1848,
+    "sps": {
+     "main-direct": 36.20619674034235,
+     "w-transfer": 52.51406843053338,
+     "w-offscreen": 35.74714618213758
+    },
+    "demandPct": {
+     "main-direct/main": 331.43497744487297,
+     "w-transfer/worker": 228.51019467047826,
+     "w-transfer/main": 105.33302155898127,
+     "w-offscreen/worker": 335.6911329049326
+    }
+   },
+   {
+    "n": 1856,
+    "sps": {
+     "main-direct": 35.90158986542042,
+     "w-transfer": 52.062624825969145,
+     "w-offscreen": 35.44589280660417
+    },
+    "demandPct": {
+     "main-direct/main": 334.2470359943063,
+     "w-transfer/worker": 230.491644247916,
+     "w-transfer/main": 106.1854737460893,
+     "w-offscreen/worker": 338.54415984026775
+    }
+   },
+   {
+    "n": 1864,
+    "sps": {
+     "main-direct": 35.60078261416824,
+     "w-transfer": 51.616976415148656,
+     "w-offscreen": 35.14840570656688
+    },
+    "demandPct": {
+     "main-direct/main": 337.0712416649036,
+     "w-transfer/worker": 232.4816530027941,
+     "w-transfer/main": 107.04160823206176,
+     "w-offscreen/worker": 341.4095108660364
+    }
+   },
+   {
+    "n": 1872,
+    "sps": {
+     "main-direct": 35.3037125256991,
+     "w-transfer": 51.17702445069236,
+     "w-offscreen": 34.85462279336494
+    },
+    "demandPct": {
+     "main-direct/main": 339.9075944566646,
+     "w-transfer/worker": 234.4802209351125,
+     "w-transfer/main": 107.9014250168986,
+     "w-offscreen/worker": 344.2871859822384
+    }
+   },
+   {
+    "n": 1880,
+    "sps": {
+     "main-direct": 35.01031840752786,
+     "w-transfer": 50.74267227912382,
+     "w-offscreen": 34.564483243539385
+    },
+    "demandPct": {
+     "main-direct/main": 342.7560943695895,
+     "w-transfer/worker": 236.4873480448713,
+     "w-transfer/main": 108.76492410059984,
+     "w-offscreen/worker": 347.1771851888738
+    }
+   },
+   {
+    "n": 1888,
+    "sps": {
+     "main-direct": 34.720540305031314,
+     "w-transfer": 50.31382528782534,
+     "w-offscreen": 34.27792746824499
+    },
+    "demandPct": {
+     "main-direct/main": 345.61674140367836,
+     "w-transfer/worker": 238.5030343320704,
+     "w-transfer/main": 109.63210548316547,
+     "w-offscreen/worker": 350.0795084859427
+    }
+   },
+   {
+    "n": 1896,
+    "sps": {
+     "main-direct": 34.4343194717557,
+     "w-transfer": 49.890390853553995,
+     "w-offscreen": 33.99489708351496
+    },
+    "demandPct": {
+     "main-direct/main": 348.4895355589311,
+     "w-transfer/worker": 240.52727979670993,
+     "w-transfer/main": 110.5029691645955,
+     "w-offscreen/worker": 352.99415587344504
+    }
+   },
+   {
+    "n": 1904,
+    "sps": {
+     "main-direct": 34.15159834054521,
+     "w-transfer": 49.4722782924666,
+     "w-offscreen": 33.71533488135163
+    },
+    "demandPct": {
+     "main-direct/main": 351.3744768353476,
+     "w-transfer/worker": 242.5600844387897,
+     "w-transfer/main": 111.37751514488993,
+     "w-offscreen/worker": 355.92112735138073
+    }
+   },
+   {
+    "n": 1912,
+    "sps": {
+     "main-direct": 33.872320495465644,
+     "w-transfer": 49.05939881160261,
+     "w-offscreen": 33.43918480161715
+    },
+    "demandPct": {
+     "main-direct/main": 354.2715652329279,
+     "w-transfer/worker": 244.60144825830974,
+     "w-transfer/main": 112.25574342404875,
+     "w-offscreen/worker": 358.86042291974974
+    }
+   },
+   {
+    "n": 1920,
+    "sps": {
+     "main-direct": 33.59643064449852,
+     "w-transfer": 48.65166546177713,
+     "w-offscreen": 33.16639190469926
+    },
+    "demandPct": {
+     "main-direct/main": 357.1808007516723,
+     "w-transfer/worker": 246.65137125527025,
+     "w-transfer/main": 113.13765400207197,
+     "w-offscreen/worker": 361.8120425785523
+    }
+   },
+   {
+    "n": 1928,
+    "sps": {
+     "main-direct": 33.32387459298192,
+     "w-transfer": 48.248993091837036,
+     "w-offscreen": 32.89690234492789
+    },
+    "demandPct": {
+     "main-direct/main": 360.1021833915803,
+     "w-transfer/worker": 248.70985342967106,
+     "w-transfer/main": 114.02324687895958,
+     "w-offscreen/worker": 364.77598632778825
+    }
+   },
+   {
+    "n": 1936,
+    "sps": {
+     "main-direct": 33.05459921777486,
+     "w-transfer": 47.851298304235414,
+     "w-offscreen": 32.63066334471942
+    },
+    "demandPct": {
+     "main-direct/main": 363.03571315265236,
+     "w-transfer/worker": 250.77689478151223,
+     "w-transfer/main": 114.91252205471162,
+     "w-offscreen/worker": 367.75225416745764
+    }
+   },
+   {
+    "n": 1944,
+    "sps": {
+     "main-direct": 32.788552442123,
+     "w-transfer": 47.45849941188123,
+     "w-offscreen": 32.367623169426025
+    },
+    "demandPct": {
+     "main-direct/main": 365.981390034888,
+     "w-transfer/worker": 252.85249531079359,
+     "w-transfer/main": 115.80547952932804,
+     "w-offscreen/worker": 370.7408460975603
+    }
+   },
+   {
+    "n": 1952,
+    "sps": {
+     "main-direct": 32.52568321120417,
+     "w-transfer": 47.07051639622218,
+     "w-offscreen": 32.107731102868264
+    },
+    "demandPct": {
+     "main-direct/main": 368.93921403828784,
+     "w-transfer/worker": 254.93665501751548,
+     "w-transfer/main": 116.70211930280885,
+     "w-offscreen/worker": 373.7417621180965
+    }
+   },
+   {
+    "n": 1960,
+    "sps": {
+     "main-direct": 32.26594146833305,
+     "w-transfer": 46.68727086652129,
+     "w-offscreen": 31.850937423530294
+    },
+    "demandPct": {
+     "main-direct/main": 371.9091851628514,
+     "w-transfer/worker": 257.0293739016776,
+     "w-transfer/main": 117.60244137515403,
+     "w-offscreen/worker": 376.75500222906606
+    }
+   },
+   {
+    "n": 1968,
+    "sps": {
+     "main-direct": 32.00927813180475,
+     "w-transfer": 46.30868602028776,
+     "w-offscreen": 31.597193381396945
+    },
+    "demandPct": {
+     "main-direct/main": 374.89130340857884,
+     "w-transfer/worker": 259.1306519632801,
+     "w-transfer/main": 118.50644574636365,
+     "w-offscreen/worker": 379.7805664304691
+    }
+   },
+   {
+    "n": 1976,
+    "sps": {
+     "main-direct": 31.75564507235812,
+     "w-transfer": 45.934686604825494,
+     "w-offscreen": 31.346451175413524
+    },
+    "demandPct": {
+     "main-direct/main": 377.88556877547,
+     "w-transfer/worker": 261.24048920232286,
+     "w-transfer/main": 119.41413241643765,
+     "w-offscreen/worker": 382.81845472230543
+    }
+   },
+   {
+    "n": 1984,
+    "sps": {
+     "main-direct": 31.504995091239905,
+     "w-transfer": 45.565198879863054,
+     "w-offscreen": 31.098663931549147
+    },
+    "demandPct": {
+     "main-direct/main": 380.8919812635251,
+     "w-transfer/worker": 263.358885618806,
+     "w-transfer/main": 120.32550138537606,
+     "w-offscreen/worker": 385.86866710457525
+    }
+   },
+   {
+    "n": 1992,
+    "sps": {
+     "main-direct": 31.257281898851726,
+     "w-transfer": 45.20015058123042,
+     "w-offscreen": 30.8537856814455
+    },
+    "demandPct": {
+     "main-direct/main": 383.9105408727441,
+     "w-transfer/worker": 265.4858412127295,
+     "w-transfer/main": 121.24055265317888,
+     "w-offscreen/worker": 388.9312035772785
+    }
+   },
+   {
+    "n": 2000,
+    "sps": {
+     "main-direct": 31.012460093962403,
+     "w-transfer": 44.83947088554939,
+     "w-offscreen": 30.611771341633236
+    },
+    "demandPct": {
+     "main-direct/main": 386.94124760312695,
+     "w-transfer/worker": 267.6213559840933,
+     "w-transfer/main": 122.15928621984605,
+     "w-offscreen/worker": 392.0060641404151
+    }
+   },
+   {
+    "n": 2008,
+    "sps": {
+     "main-direct": 30.770485143468637,
+     "w-transfer": 44.4830903759052,
+     "w-offscreen": 30.372576693299052
+    },
+    "demandPct": {
+     "main-direct/main": 389.9841014546737,
+     "w-transfer/worker": 269.7654299328975,
+     "w-transfer/main": 123.08170208537766,
+     "w-offscreen/worker": 395.09324879398525
+    }
+   },
+   {
+    "n": 2016,
+    "sps": {
+     "main-direct": 30.53131336268776,
+     "w-transfer": 44.130941008468454,
+     "w-offscreen": 30.136158362586905
+    },
+    "demandPct": {
+     "main-direct/main": 393.0391024273842,
+     "w-transfer/worker": 271.9180630591419,
+     "w-transfer/main": 124.00780024977365,
+     "w-offscreen/worker": 398.19275753798865
+    }
+   },
+   {
+    "n": 2024,
+    "sps": {
+     "main-direct": 30.294901896166802,
+     "w-transfer": 43.782956080037394,
+     "w-offscreen": 29.902473801417404
+    },
+    "demandPct": {
+     "main-direct/main": 396.10625052125863,
+     "w-transfer/worker": 274.07925536282676,
+     "w-transfer/main": 124.93758071303404,
+     "w-offscreen/worker": 401.3045903724256
+    }
+   },
+   {
+    "n": 2032,
+    "sps": {
+     "main-direct": 30.061208698992406,
+     "w-transfer": 43.439070196471626,
+     "w-offscreen": 29.67148126880998
+    },
+    "demandPct": {
+     "main-direct/main": 399.1855457362969,
+     "w-transfer/worker": 276.249006843952,
+     "w-transfer/main": 125.87104347515881,
+     "w-offscreen/worker": 404.4287472972959
+    }
+   },
+   {
+    "n": 2040,
+    "sps": {
+     "main-direct": 29.830192518587065,
+     "w-transfer": 43.099219241989424,
+     "w-offscreen": 29.443139812692962
+    },
+    "demandPct": {
+     "main-direct/main": 402.276988072499,
+     "w-transfer/worker": 278.4273175025175,
+     "w-transfer/main": 126.80818853614801,
+     "w-offscreen/worker": 407.56522831259963
+    }
+   },
+   {
+    "n": 2048,
+    "sps": {
+     "main-direct": 29.601812876977167,
+     "w-transfer": 42.76334034930178,
+     "w-offscreen": 29.217409252187114
+    },
+    "demandPct": {
+     "main-direct/main": 405.38057752986504,
+     "w-transfer/worker": 280.61418733852327,
+     "w-transfer/main": 127.74901589600161,
+     "w-offscreen/worker": 410.7140334183367
+    }
+   }
+  ],
+  "crossoverN": {
+   "main-direct/main": 988.1110445828579,
+   "w-transfer/worker": 1221.9949074266106,
+   "w-transfer/main": 1797.1431227409414,
+   "w-offscreen/worker": 983.4519341541584
+  },
+  "budget": {
+   "n": 1120,
+   "periodMs": 16.666666666666668,
+   "rows": [
+    {
+     "arch": "main-direct",
+     "thread": "main",
+     "segments": [
+      [
+       "step",
+       6.3853059864291515
+      ],
+      [
+       "step",
+       6.3853059864291515
+      ],
+      [
+       "summary",
+       1.0979752037803632
+      ],
+      [
+       "draw",
+       7.195662596419633
+      ]
+     ]
+    },
+    {
+     "arch": "w-transfer",
+     "thread": "worker",
+     "segments": [
+      [
+       "step",
+       6.3853059864291515
+      ],
+      [
+       "step",
+       6.3853059864291515
+      ],
+      [
+       "summary",
+       1.0979752037803632
+      ],
+      [
+       "copy",
+       0.13591280484255908
+      ]
+     ]
+    },
+    {
+     "arch": "w-transfer",
+     "thread": "main",
+     "segments": [
+      [
+       "draw",
+       7.195662596419633
+      ]
+     ]
+    },
+    {
+     "arch": "w-offscreen",
+     "thread": "worker",
+     "segments": [
+      [
+       "step",
+       6.3853059864291515
+      ],
+      [
+       "step",
+       6.3853059864291515
+      ],
+      [
+       "summary",
+       1.0979752037803632
+      ],
+      [
+       "draw",
+       7.407133547310892
+      ]
+     ]
+    },
+    {
+     "arch": "w-offscreen",
+     "thread": "main",
+     "segments": []
+    }
+   ]
+  }
+ },
+ "e4": [
+  {
+   "n": 768,
+   "arch": "main-direct",
+   "predictedSps": 120,
+   "sps": [
+    120.05978026672534,
+    120.06037948853646,
+    120.05738050924573,
+    120.06218158528287,
+    120.0603809536338
+   ],
+   "rafGapP95": [
+    12.60009765625,
+    12.60009765625,
+    11.509985351562491,
+    11.699951171875,
+    11.39990234375
+   ],
+   "fps": [
+    59.43009106458636,
+    59.53035469227599,
+    59.52886768797321,
+    59.08138993913587,
+    59.03052036063344
+   ]
+  },
+  {
+   "n": 768,
+   "arch": "w-transfer",
+   "predictedSps": 120,
+   "sps": [
+    120.05497938273147,
+    120.05077800864557,
+    120.05317896710426,
+    120.04897918384685,
+    120.05197920831668
+   ],
+   "rafGapP95": [
+    9.199951171875,
+    9.300048828125,
+    9.300048828125,
+    9.300048828125,
+    10.199951171875
+   ],
+   "fps": [
+    59.977508434337125,
+    59.975409496409114,
+    59.97660897607207,
+    59.974510832896016,
+    59.97600959616154
+   ]
+  },
+  {
+   "n": 768,
+   "arch": "w-offscreen",
+   "predictedSps": 120,
+   "sps": [
+    120.04837861102354,
+    120.05257981716646,
+    119.98380247959447,
+    120.0477780442092,
+    120.05017888267243
+   ],
+   "rafGapP95": [
+    8.900146484375,
+    8.89990234375,
+    8.900146484375,
+    9.199951171875,
+    10.10009765625
+   ],
+   "fps": [
+    58.92466210757567,
+    58.82676371557241,
+    58.79206321500129,
+    58.124715181271974,
+    58.02591910190787
+   ]
+  },
+  {
+   "n": 1024,
+   "arch": "main-direct",
+   "predictedSps": 112.3038951416463,
+   "sps": [
+    113.95954380550597,
+    113.86071721861877,
+    113.4699315762371,
+    113.95612577872241,
+    114.18230257939635
+   ],
+   "rafGapP95": [
+    11.89990234375,
+    11.89990234375,
+    11.89990234375,
+    11.89990234375,
+    11.89990234375
+   ],
+   "fps": [
+    56.929789646697934,
+    56.93035860930939,
+    56.68497903412021,
+    56.928082132440714,
+    57.04115903813101
+   ]
+  },
+  {
+   "n": 1024,
+   "arch": "w-transfer",
+   "predictedSps": 120,
+   "sps": [
+    120.02798321007396,
+    120.0231848686587,
+    120.0201862831037,
+    119.98979969525051,
+    120.01478979225236
+   ],
+   "rafGapP95": [
+    9.2998046875,
+    9.300048828125,
+    9.300048828125,
+    9.199951171875,
+    10.099853515625
+   ],
+   "fps": [
+    59.96402158704777,
+    59.911656393639376,
+    59.9601263695772,
+    59.94490409775223,
+    59.957430370817164
+   ]
+  },
+  {
+   "n": 1024,
+   "arch": "w-offscreen",
+   "predictedSps": 111.27886716990413,
+   "sps": [
+    112.46682283641766,
+    112.27361460414602,
+    113.83852691753845,
+    112.53248051169298,
+    114.05266786438737
+   ],
+   "rafGapP95": [
+    9.10009765625,
+    9,
+    9.10009765625,
+    8.90003662109375,
+    10.199951171875
+   ],
+   "fps": [
+    56.18342616361487,
+    56.13680730207301,
+    56.869290444319034,
+    56.21627023785729,
+    56.97635467370798
+   ]
+  },
+  {
+   "n": 1120,
+   "arch": "main-direct",
+   "predictedSps": 94.94760181575751,
+   "sps": [
+    97.07087873637909,
+    96.98933141033523,
+    95.68277780079745,
+    96.87771883422174,
+    97.02529099968655
+   ],
+   "rafGapP95": [
+    14,
+    14.099853515625,
+    14.400146484375,
+    14,
+    14
+   ],
+   "fps": [
+    48.48545436369089,
+    48.44467120444064,
+    47.84138890039873,
+    48.43885941711087,
+    48.46268396997732
+   ]
+  },
+  {
+   "n": 1120,
+   "arch": "w-transfer",
+   "predictedSps": 120,
+   "sps": [
+    119.94902166579203,
+    120.00339667971875,
+    120.01598880783452,
+    120.0135908006274,
+    120.01119142534917
+   ],
+   "rafGapP95": [
+    9.10009765625,
+    9.199951171875,
+    9.2998046875,
+    9.10009765625,
+    9.800048828125
+   ],
+   "fps": [
+    59.924532073868605,
+    59.951738557727936,
+    59.908064354951534,
+    59.90686734802342,
+    59.90566965819886
+   ]
+  },
+  {
+   "n": 1120,
+   "arch": "w-offscreen",
+   "predictedSps": 94.0038660005839,
+   "sps": [
+    97.26060897845841,
+    95.74351109470533,
+    96.87481278518662,
+    95.38092381523694,
+    97.24894430424027
+   ],
+   "rafGapP95": [
+    9,
+    9.199951171875,
+    9.099853515625,
+    9.2998046875,
+    10.199951171875
+   ],
+   "fps": [
+    48.58032473127522,
+    47.82178503007985,
+    48.38741938909219,
+    47.69046190761847,
+    48.624472152120134
+   ]
+  },
+  {
+   "n": 2048,
+   "arch": "main-direct",
+   "predictedSps": 29.601812876977167,
+   "sps": [
+    29.071219421797764,
+    29.069041399939728,
+    29.17199495606287,
+    29.129506381206603,
+    29.093744773843973
+   ],
+   "rafGapP95": [
+    48.10009765625,
+    47.300048828125,
+    47.300048828125,
+    47.300048828125,
+    47.305041503906246
+   ],
+   "fps": [
+    14.535609710898882,
+    14.484573893440757,
+    14.536045431873793,
+    14.51487389885466,
+    14.496883134733253
+   ]
+  },
+  {
+   "n": 2048,
+   "arch": "w-transfer",
+   "predictedSps": 42.76334034930178,
+   "sps": [
+    41.95091763120995,
+    42.180807526614416,
+    42.12144340521372,
+    41.91010303363204,
+    42.14500056847201
+   ],
+   "rafGapP95": [
+    20.7001953125,
+    20.800048828125,
+    20.7998046875,
+    20.800048828125,
+    20.799853515625
+   ],
+   "fps": [
+    20.92551724699639,
+    21.040426503204582,
+    21.01081477914097,
+    20.905158537014074,
+    21.022565449439234
+   ]
+  },
+  {
+   "n": 2048,
+   "arch": "w-offscreen",
+   "predictedSps": 29.217409252187114,
+   "sps": [
+    29.582103044323976,
+    29.581216000059726,
+    29.464936653446518,
+    29.561274802180225,
+    29.375471552970726
+   ],
+   "rafGapP95": [
+    9.199951171875,
+    9.10009765625,
+    9.2998046875,
+    9.699951171875,
+    10.199951171875
+   ],
+   "fps": [
+    14.741081753506036,
+    14.740639729759492,
+    14.732468326723259,
+    14.730702815275619,
+    14.687735776485363
+   ]
+  }
+ ],
+ "e6": [
+  {
+   "n": 768,
+   "arch": "main-direct",
+   "boundMs": 6.5436942801713265,
+   "noYieldBoundMs": 10.552940925932246,
+   "handler": {
+    "count": 3003,
+    "p5": 3.199951171875,
+    "p25": 5.39990234375,
+    "p50": 6.300048828125,
+    "p75": 6.699951171875,
+    "p95": 10.199951171875,
+    "max": 23.099853515625,
+    "runMax": [
+     23.099853515625,
+     13.5,
+     10.89990234375,
+     11.5,
+     18.89990234375
+    ]
+   },
+   "strokeToDraw": {
+    "count": 3003,
+    "p5": 20.5,
+    "p25": 27.300048828125,
+    "p50": 28.5,
+    "p75": 30.699951171875,
+    "p95": 35.49001464843751,
+    "max": 49.800048828125,
+    "runMax": [
+     49.800048828125,
+     44.599853515625,
+     43.800048828125,
+     44.199951171875,
+     44
+    ]
+   },
+   "dispatched": [
+    600,
+    601,
+    601,
+    601,
+    600
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 768,
+   "arch": "w-transfer",
+   "boundMs": 4.0092466457609195,
+   "noYieldBoundMs": null,
+   "handler": {
+    "count": 3005,
+    "p5": 0.10009765625,
+    "p25": 1.39990234375,
+    "p50": 2.60009765625,
+    "p75": 3.699951171875,
+    "p95": 4.5,
+    "max": 6.39990234375,
+    "runMax": [
+     4.10009765625,
+     4.800048828125,
+     6.39990234375,
+     4.89990234375,
+     5.5
+    ]
+   },
+   "strokeToDraw": {
+    "count": 3005,
+    "p5": 29.699951171875,
+    "p25": 30.7998046875,
+    "p50": 32,
+    "p75": 32.900146484375,
+    "p95": 34.300048828125,
+    "max": 39.800048828125,
+    "runMax": [
+     34,
+     34.60009765625,
+     38.89990234375,
+     39.800048828125,
+     34.900146484375
+    ]
+   },
+   "dispatched": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 768,
+   "arch": "w-offscreen",
+   "boundMs": 0,
+   "noYieldBoundMs": null,
+   "handler": {
+    "count": 3005,
+    "p5": 0,
+    "p25": 0.10009765625,
+    "p50": 0.199951171875,
+    "p75": 3.5,
+    "p95": 8.10009765625,
+    "max": 9.800048828125,
+    "runMax": [
+     9.800048828125,
+     9.5,
+     6.10009765625,
+     5.89990234375,
+     5.60009765625
+    ]
+   },
+   "strokeToDraw": {
+    "count": 3005,
+    "p5": 12.80029296875,
+    "p25": 27.10009765625,
+    "p50": 28.60009765625,
+    "p75": 31.900146484375,
+    "p95": 36.000244140625,
+    "max": 44.900146484375,
+    "runMax": [
+     44.400146484375,
+     44.699951171875,
+     44.900146484375,
+     44.60009765625,
+     44.89990234375
+    ]
+   },
+   "dispatched": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 1024,
+   "arch": "main-direct",
+   "boundMs": 11.600014800382986,
+   "noYieldBoundMs": 17.808821301144064,
+   "handler": {
+    "count": 2480,
+    "p5": 3.7950439453125004,
+    "p25": 7.9749755859375,
+    "p50": 13.800048828125,
+    "p75": 17,
+    "p95": 22.605090332031224,
+    "max": 30.099853515625,
+    "runMax": [
+     24.699951171875,
+     30,
+     27.2001953125,
+     30.099853515625,
+     27.7998046875
+    ]
+   },
+   "strokeToDraw": {
+    "count": 2480,
+    "p5": 22.699951171875,
+    "p25": 26.900146484375,
+    "p50": 33.60009765625,
+    "p75": 38.10009765625,
+    "p95": 47.004992675781224,
+    "max": 56.699951171875,
+    "runMax": [
+     50.60009765625,
+     56.699951171875,
+     53,
+     55.800048828125,
+     53.599853515625
+    ]
+   },
+   "dispatched": [
+    497,
+    491,
+    504,
+    505,
+    483
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 1024,
+   "arch": "w-transfer",
+   "boundMs": 6.20880650076108,
+   "noYieldBoundMs": null,
+   "handler": {
+    "count": 3005,
+    "p5": 0.800048828125,
+    "p25": 4,
+    "p50": 5.199951171875,
+    "p75": 6.800048828125,
+    "p95": 8.199951171875,
+    "max": 15.39990234375,
+    "runMax": [
+     13.39990234375,
+     11.300048828125,
+     14.800048828125,
+     15.39990234375,
+     10.39990234375
+    ]
+   },
+   "strokeToDraw": {
+    "count": 3005,
+    "p5": 34.10009765625,
+    "p25": 35.7998046875,
+    "p50": 37,
+    "p75": 38.60009765625,
+    "p95": 40.2001953125,
+    "max": 59,
+    "runMax": [
+     40.7998046875,
+     44.599853515625,
+     44.699951171875,
+     59,
+     43.89990234375
+    ]
+   },
+   "dispatched": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 1024,
+   "arch": "w-offscreen",
+   "boundMs": 0,
+   "noYieldBoundMs": null,
+   "handler": {
+    "count": 3005,
+    "p5": 0,
+    "p25": 0.10009765625,
+    "p50": 0.199951171875,
+    "p75": 4.300048828125,
+    "p95": 8.199951171875,
+    "max": 16.5,
+    "runMax": [
+     7,
+     10.39990234375,
+     14.800048828125,
+     10,
+     16.5
+    ]
+   },
+   "strokeToDraw": {
+    "count": 3005,
+    "p5": 20.420068359375,
+    "p25": 25.400146484375,
+    "p50": 30.2001953125,
+    "p75": 34.89990234375,
+    "p95": 40.699951171875,
+    "max": 77.600341796875,
+    "runMax": [
+     44.800048828125,
+     44.7998046875,
+     77.600341796875,
+     46.39990234375,
+     47.800048828125
+    ]
+   },
+   "dispatched": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 1120,
+   "arch": "main-direct",
+   "boundMs": 13.868587176638666,
+   "noYieldBoundMs": 21.0642497730583,
+   "handler": {
+    "count": 1992,
+    "p5": 4.10009765625,
+    "p25": 11.199951171875,
+    "p50": 17,
+    "p75": 20.199951171875,
+    "p95": 22,
+    "max": 40.300048828125,
+    "runMax": [
+     25.900146484375,
+     26.5,
+     30.800048828125,
+     40.300048828125,
+     26.10009765625
+    ]
+   },
+   "strokeToDraw": {
+    "count": 1992,
+    "p5": 27.254870605468753,
+    "p25": 34.17498779296875,
+    "p50": 39.099853515625,
+    "p75": 43.5,
+    "p95": 51.60009765625,
+    "max": 81.5,
+    "runMax": [
+     55.800048828125,
+     57.599853515625,
+     62.89990234375,
+     81.5,
+     55.599853515625
+    ]
+   },
+   "dispatched": [
+    405,
+    404,
+    379,
+    394,
+    410
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 1120,
+   "arch": "w-transfer",
+   "boundMs": 7.195662596419633,
+   "noYieldBoundMs": null,
+   "handler": {
+    "count": 3005,
+    "p5": 1.10009765625,
+    "p25": 3.300048828125,
+    "p50": 4.39990234375,
+    "p75": 5.5,
+    "p95": 12.199951171875,
+    "max": 17.699951171875,
+    "runMax": [
+     14.5,
+     13.39990234375,
+     14.10009765625,
+     17.699951171875,
+     14.89990234375
+    ]
+   },
+   "strokeToDraw": {
+    "count": 3005,
+    "p5": 36.199951171875,
+    "p25": 37.39990234375,
+    "p50": 38.800048828125,
+    "p75": 43.900146484375,
+    "p95": 46.89990234375,
+    "max": 69.699951171875,
+    "runMax": [
+     48.400146484375,
+     52,
+     69.699951171875,
+     62.39990234375,
+     56.199951171875
+    ]
+   },
+   "dispatched": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 1120,
+   "arch": "w-offscreen",
+   "boundMs": 0,
+   "noYieldBoundMs": null,
+   "handler": {
+    "count": 3005,
+    "p5": 0,
+    "p25": 0.10009765625,
+    "p50": 0.199951171875,
+    "p75": 5.5,
+    "p95": 8.199951171875,
+    "max": 13.5,
+    "runMax": [
+     10.199951171875,
+     7.10009765625,
+     13.5,
+     9.60009765625,
+     8.39990234375
+    ]
+   },
+   "strokeToDraw": {
+    "count": 3005,
+    "p5": 23.60009765625,
+    "p25": 29.599853515625,
+    "p50": 35.000244140625,
+    "p75": 40.39990234375,
+    "p95": 46.5,
+    "max": 53.7001953125,
+    "runMax": [
+     53.7001953125,
+     49.099853515625,
+     50.300048828125,
+     52.10009765625,
+     51.099853515625
+    ]
+   },
+   "dispatched": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 2048,
+   "arch": "main-direct",
+   "boundMs": 46.27192693897724,
+   "noYieldBoundMs": 67.56342958831084,
+   "handler": {
+    "count": 1375,
+    "p5": 10.27001953125,
+    "p25": 18.300048828125,
+    "p50": 30.5,
+    "p75": 39.10009765625,
+    "p95": 46.60009765625,
+    "max": 62.599853515625,
+    "runMax": [
+     47.2001953125,
+     47.900146484375,
+     62.599853515625,
+     47.10009765625,
+     47.099853515625
+    ]
+   },
+   "strokeToDraw": {
+    "count": 1375,
+    "p5": 82.0698974609375,
+    "p25": 91.300048828125,
+    "p50": 124.2998046875,
+    "p75": 138,
+    "p95": 148,
+    "max": 171.199951171875,
+    "runMax": [
+     159.699951171875,
+     154.199951171875,
+     171.199951171875,
+     157.89990234375,
+     156.699951171875
+    ]
+   },
+   "dispatched": [
+    275,
+    274,
+    272,
+    280,
+    274
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 2048,
+   "arch": "w-transfer",
+   "boundMs": 21.2915026493336,
+   "noYieldBoundMs": null,
+   "handler": {
+    "count": 2507,
+    "p5": 0,
+    "p25": 0.199951171875,
+    "p50": 6.39990234375,
+    "p75": 15.300048828125,
+    "p95": 23.0001708984375,
+    "max": 30.699951171875,
+    "runMax": [
+     30.699951171875,
+     28.499755859375,
+     29.5,
+     30.199951171875,
+     28.699951171875
+    ]
+   },
+   "strokeToDraw": {
+    "count": 2507,
+    "p5": 77.660009765625,
+    "p25": 86.60009765625,
+    "p50": 102.599853515625,
+    "p75": 114.8499755859375,
+    "p95": 124.26984863281248,
+    "max": 137,
+    "runMax": [
+     133.699951171875,
+     129.199951171875,
+     136.60009765625,
+     137,
+     133.39990234375
+    ]
+   },
+   "dispatched": [
+    512,
+    494,
+    495,
+    501,
+    505
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  },
+  {
+   "n": 2048,
+   "arch": "w-offscreen",
+   "boundMs": 0,
+   "noYieldBoundMs": null,
+   "handler": {
+    "count": 3005,
+    "p5": 0,
+    "p25": 0.10009765625,
+    "p50": 0.199951171875,
+    "p75": 3.699951171875,
+    "p95": 8.199951171875,
+    "max": 10.39990234375,
+    "runMax": [
+     9.800048828125,
+     10.300048828125,
+     10.39990234375,
+     8.39990234375,
+     5.89990234375
+    ]
+   },
+   "strokeToDraw": {
+    "count": 3005,
+    "p5": 75.620068359375,
+    "p25": 90.7001953125,
+    "p50": 108.000244140625,
+    "p75": 125.699951171875,
+    "p95": 140.87998046874998,
+    "max": 159.000244140625,
+    "runMax": [
+     158.10009765625,
+     153.699951171875,
+     151.800048828125,
+     159.000244140625,
+     157.199951171875
+    ]
+   },
+   "dispatched": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ],
+   "raw": [
+    601,
+    601,
+    601,
+    601,
+    601
+   ]
+  }
+ ],
+ "e6Example": {
+  "n": 1120,
+  "arch": "main-direct",
+  "rep": 1,
+  "seq": 101,
+  "coalesced": 2,
+  "newestMs": 15.5,
+  "handlerMs": 26.5,
+  "drawEndMs": 57.599853515625,
+  "drawChunk": 117,
+  "chunks": [
+   {
+    "chunk": 115,
+    "start": -8.400146484375,
+    "end": 5.800048828125
+   },
+   {
+    "chunk": 116,
+    "start": 12.5,
+    "end": 26.5
+   },
+   {
+    "chunk": 117,
+    "start": 35.099853515625,
+    "end": 49.099853515625
+   },
+   {
+    "chunk": 118,
+    "start": 57.599853515625,
+    "end": 71.5
+   }
+  ],
+  "draws": [
+   {
+    "chunk": 114,
+    "start": -15.300048828125,
+    "end": -8.5
+   },
+   {
+    "chunk": 115,
+    "start": 5.800048828125,
+    "end": 12.39990234375
+   },
+   {
+    "chunk": 116,
+    "start": 26.599853515625,
+    "end": 35
+   },
+   {
+    "chunk": 117,
+    "start": 49.099853515625,
+    "end": 57.599853515625
+   }
+  ]
+ }
+}

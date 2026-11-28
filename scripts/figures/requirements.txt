@@ -1,0 +1,4 @@
+# Environment for scripts/figures/ (make_figures.py, make_tables.py) (python3 -m venv .venv && .venv/bin/pip install -r scripts/figures/requirements.txt)
+matplotlib==3.11.2
+numpy==2.5.5
+pymupdf==2.1

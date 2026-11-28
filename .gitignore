@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+
+# Rebuildable document QA images and Python bytecode
+tmp/
+__pycache__/
+.venv/

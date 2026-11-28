@@ -1,0 +1,51 @@
+{
+ "url": "http://127.0.0.1:5173/",
+ "grid": 512,
+ "preset": "S1",
+ "brushLayer": "B",
+ "brushRadius": 10,
+ "strokeTurns": 0.8,
+ "spiralRadiusOfCanvas": [
+  0.2,
+  0.45
+ ],
+ "stroke": "one drag, ~60 moves/s",
+ "engine": "K1 + R1",
+ "strokeMs": 2500,
+ "runBeforeStrokeMs": 6000,
+ "viewport": "1600x1160 @2x",
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+ "capturedAt": "2026-11-18T16:03:47.195Z",
+ "frames": [
+  {
+   "delayMs": 150,
+   "file": "app-full-150ms.png",
+   "readouts": "MODEL T 247.5 tu BIO ON 0.633 QUORUM T 65.4 tu"
+  },
+  {
+   "delayMs": 1000,
+   "file": "app-full-1000ms.png",
+   "readouts": "MODEL T 270.6 tu BIO ON 0.730 QUORUM T 65.4 tu"
+  },
+  {
+   "delayMs": 2500,
+   "file": "app-full-2500ms.png",
+   "readouts": "MODEL T 309.7 tu BIO ON 0.929 QUORUM T 65.4 tu"
+  },
+  {
+   "delayMs": 4500,
+   "file": "app-full-4500ms.png",
+   "readouts": "MODEL T 361.2 tu BIO ON 1.000 QUORUM T 65.4 tu"
+  },
+  {
+   "delayMs": 7000,
+   "file": "app-full-7000ms.png",
+   "readouts": "MODEL T 424.8 tu BIO ON 1.000 QUORUM T 65.4 tu"
+  },
+  {
+   "delayMs": 10000,
+   "file": "app-full-10000ms.png",
+   "readouts": "MODEL T 500.3 tu BIO ON 1.000 QUORUM T 65.4 tu"
+  }
+ ]
+}

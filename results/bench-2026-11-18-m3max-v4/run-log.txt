@@ -1,0 +1,267 @@
+== micro Wed Nov 18 12:41:08 CET 2026
+building…
+N=512: kernel K0_noPow early round 1/5
+N=512: kernel K0_noPow late round 2/5
+N=512: kernel K0 early round 4/5
+N=512: kernel K0 early round 5/5
+N=512: summary and copy costs
+N=512: main-thread draw R0 round 1/5
+N=512: main-thread draw R0 round 3/5
+N=512: worker draw R0_cached round 1/5
+N=512: worker draw R1_1024 round 4/5
+N=768: kernel K0 early round 1/5
+N=768: kernel K1 late round 1/5
+N=768: kernel K0 late round 2/5
+N=768: kernel K0_noPow late round 3/5
+N=768: kernel K0_noPow late round 4/5
+N=768: kernel K1 late round 5/5
+N=768: summary and copy costs
+N=768: main-thread draw R1_4096 round 1/5
+N=768: main-thread draw R0_cached round 3/5
+N=768: main-thread draw R1_4096 round 5/5
+N=768: worker draw R0_cached round 3/5
+N=1024: kernel K0 early round 1/5
+N=1024: kernel K1 late round 1/5
+N=1024: kernel K1 late round 2/5
+N=1024: kernel K1 late round 3/5
+N=1024: kernel K1 early round 4/5
+N=1024: kernel K1 early round 5/5
+N=1024: summary and copy costs
+N=1024: main-thread draw R0_cached round 2/5
+N=1024: main-thread draw R0_cached round 3/5
+N=1024: main-thread draw R0_cached round 5/5
+N=1024: worker draw R0_cached round 2/5
+N=1024: worker draw R0_cached round 4/5
+N=1120: kernel K0 early round 1/5
+N=1120: kernel K1 late round 1/5
+N=1120: kernel K1 late round 2/5
+N=1120: kernel K1 late round 3/5
+N=1120: kernel K1 early round 4/5
+N=1120: kernel K0_noPow early round 5/5
+N=1120: kernel K1 late round 5/5
+N=1120: summary and copy costs
+N=1120: main-thread draw R0 round 1/5
+N=1120: main-thread draw R0 round 2/5
+N=1120: main-thread draw R0 round 4/5
+N=1120: main-thread draw R1_1024 round 5/5
+N=1120: worker draw R0_cached round 2/5
+N=1120: worker draw R1_1024 round 4/5
+N=1216: kernel K0 early round 1/5
+N=1216: kernel K1 late round 1/5
+N=1216: kernel K1 late round 2/5
+N=1216: kernel K1 late round 3/5
+N=1216: kernel K1 early round 4/5
+N=1216: kernel K0_noPow early round 5/5
+N=1216: kernel K0 late round 5/5
+N=1216: summary and copy costs
+N=1216: main-thread draw R0_cached round 1/5
+N=1216: main-thread draw R0 round 2/5
+N=1216: main-thread draw R0 round 4/5
+N=1216: main-thread draw R1_1024 round 5/5
+N=1216: worker draw R0_cached round 2/5
+N=1216: worker draw R0_cached round 4/5
+N=1248: kernel K0 early round 1/5
+N=1248: kernel K1 late round 1/5
+N=1248: kernel K1 late round 2/5
+N=1248: kernel K1 late round 3/5
+N=1248: kernel K1 early round 4/5
+N=1248: kernel K0_noPow early round 5/5
+N=1248: kernel K0 late round 5/5
+N=1248: summary and copy costs
+N=1248: main-thread draw R0_cached round 1/5
+N=1248: main-thread draw R0 round 2/5
+N=1248: main-thread draw R0 round 4/5
+N=1248: main-thread draw R0_cached round 5/5
+N=1248: worker draw R1_4096 round 2/5
+N=1248: worker draw R0_cached round 4/5
+N=1280: kernel K0 early round 1/5
+N=1280: kernel K1 late round 1/5
+N=1280: kernel K1 late round 2/5
+N=1280: kernel K1 late round 3/5
+N=1280: kernel K1 early round 4/5
+N=1280: kernel K0_noPow early round 5/5
+N=1280: kernel K0 late round 5/5
+N=1280: summary and copy costs
+N=1280: main-thread draw R0_cached round 1/5
+N=1280: main-thread draw R0 round 2/5
+N=1280: main-thread draw R1_4096 round 4/5
+N=1280: main-thread draw R0_cached round 5/5
+N=1280: worker draw R1_4096 round 1/5
+N=1280: worker draw R0_cached round 3/5
+N=1280: worker draw R1_1024 round 5/5
+N=2048: kernel K0 early round 1/5
+N=2048: kernel K0_noPow late round 1/5
+N=2048: kernel K0 early round 2/5
+N=2048: kernel K1 early round 3/5
+N=2048: kernel K0 late round 3/5
+N=2048: kernel K1 early round 4/5
+N=2048: kernel K0_noPow early round 5/5
+N=2048: kernel K1 late round 5/5
+N=2048: summary and copy costs
+N=2048: main-thread draw R0 round 1/5
+N=2048: main-thread draw R0_cached round 1/5
+N=2048: main-thread draw R0_cached round 2/5
+N=2048: main-thread draw R0 round 2/5
+N=2048: main-thread draw R0 round 3/5
+N=2048: main-thread draw R0 round 4/5
+N=2048: main-thread draw R0_cached round 4/5
+N=2048: main-thread draw R0_cached round 5/5
+N=2048: main-thread draw R1_4096 round 5/5
+N=2048: worker draw R1_1024 round 1/5
+N=2048: worker draw R0_cached round 2/5
+N=2048: worker draw R0_cached round 3/5
+N=2048: worker draw R0_cached round 4/5
+N=2048: worker draw R1_1024 round 5/5
+N=2048: worker draw R0_cached round 5/5
+done
+saved results/bench-2026-11-18-m3max-v4/micro.json
+micro exit 0
+fit exit 0
+== e4 Wed Nov 18 12:44:57 CET 2026
+[1/60] e4 rep 1 768² main-direct: ~120.1 SPS, 1189 draws, 0 edits
+[2/60] e4 rep 1 768² w-transfer: ~120.1 SPS, 1200 draws, 0 edits
+[3/60] e4 rep 1 768² w-offscreen: ~120.0 SPS, 1179 draws, 0 edits
+[4/60] e4 rep 1 1024² w-transfer: ~120.0 SPS, 1200 draws, 0 edits
+[5/60] e4 rep 1 1024² w-offscreen: ~112.5 SPS, 1124 draws, 0 edits
+[6/60] e4 rep 1 1024² main-direct: ~114.0 SPS, 1139 draws, 0 edits
+[7/60] e4 rep 1 1120² w-offscreen: ~97.3 SPS, 972 draws, 0 edits
+[8/60] e4 rep 1 1120² main-direct: ~97.1 SPS, 970 draws, 0 edits
+[9/60] e4 rep 1 1120² w-transfer: ~119.9 SPS, 1199 draws, 0 edits
+[10/60] e4 rep 1 2048² main-direct: ~29.1 SPS, 291 draws, 0 edits
+[11/60] e4 rep 1 2048² w-transfer: ~42.0 SPS, 419 draws, 0 edits
+[12/60] e4 rep 1 2048² w-offscreen: ~29.6 SPS, 295 draws, 0 edits
+[13/60] e4 rep 2 768² w-transfer: ~120.1 SPS, 1200 draws, 0 edits
+[14/60] e4 rep 2 768² w-offscreen: ~120.1 SPS, 1177 draws, 0 edits
+[15/60] e4 rep 2 768² main-direct: ~120.1 SPS, 1191 draws, 0 edits
+[16/60] e4 rep 2 1024² w-offscreen: ~112.3 SPS, 1123 draws, 0 edits
+[17/60] e4 rep 2 1024² main-direct: ~113.9 SPS, 1139 draws, 0 edits
+[18/60] e4 rep 2 1024² w-transfer: ~120.0 SPS, 1199 draws, 0 edits
+[19/60] e4 rep 2 1120² main-direct: ~97.0 SPS, 969 draws, 0 edits
+[20/60] e4 rep 2 1120² w-transfer: ~120.0 SPS, 1200 draws, 0 edits
+[21/60] e4 rep 2 1120² w-offscreen: ~95.7 SPS, 957 draws, 0 edits
+[22/60] e4 rep 2 2048² w-transfer: ~42.2 SPS, 421 draws, 0 edits
+[23/60] e4 rep 2 2048² w-offscreen: ~29.6 SPS, 295 draws, 0 edits
+[24/60] e4 rep 2 2048² main-direct: ~29.1 SPS, 290 draws, 0 edits
+[25/60] e4 rep 3 768² w-offscreen: ~120.0 SPS, 1176 draws, 0 edits
+[26/60] e4 rep 3 768² main-direct: ~120.1 SPS, 1191 draws, 0 edits
+[27/60] e4 rep 3 768² w-transfer: ~120.1 SPS, 1200 draws, 0 edits
+[28/60] e4 rep 3 1024² main-direct: ~113.5 SPS, 1134 draws, 0 edits
+[29/60] e4 rep 3 1024² w-transfer: ~120.0 SPS, 1200 draws, 0 edits
+[30/60] e4 rep 3 1024² w-offscreen: ~113.8 SPS, 1138 draws, 0 edits
+[31/60] e4 rep 3 1120² w-transfer: ~120.0 SPS, 1199 draws, 0 edits
+[32/60] e4 rep 3 1120² w-offscreen: ~96.9 SPS, 968 draws, 0 edits
+[33/60] e4 rep 3 1120² main-direct: ~95.7 SPS, 957 draws, 0 edits
+[34/60] e4 rep 3 2048² w-offscreen: ~29.5 SPS, 295 draws, 0 edits
+[35/60] e4 rep 3 2048² main-direct: ~29.2 SPS, 291 draws, 0 edits
+[36/60] e4 rep 3 2048² w-transfer: ~42.1 SPS, 421 draws, 0 edits
+[37/60] e4 rep 4 768² main-direct: ~120.1 SPS, 1182 draws, 0 edits
+[38/60] e4 rep 4 768² w-transfer: ~120.0 SPS, 1200 draws, 0 edits
+[39/60] e4 rep 4 768² w-offscreen: ~120.0 SPS, 1163 draws, 0 edits
+[40/60] e4 rep 4 1024² w-transfer: ~120.0 SPS, 1199 draws, 0 edits
+[41/60] e4 rep 4 1024² w-offscreen: ~112.5 SPS, 1125 draws, 0 edits
+[42/60] e4 rep 4 1024² main-direct: ~114.0 SPS, 1139 draws, 0 edits
+[43/60] e4 rep 4 1120² w-offscreen: ~95.4 SPS, 954 draws, 0 edits
+[44/60] e4 rep 4 1120² main-direct: ~96.9 SPS, 969 draws, 0 edits
+[45/60] e4 rep 4 1120² w-transfer: ~120.0 SPS, 1199 draws, 0 edits
+[46/60] e4 rep 4 2048² main-direct: ~29.1 SPS, 291 draws, 0 edits
+[47/60] e4 rep 4 2048² w-transfer: ~41.9 SPS, 419 draws, 0 edits
+[48/60] e4 rep 4 2048² w-offscreen: ~29.6 SPS, 295 draws, 0 edits
+[49/60] e4 rep 5 768² w-transfer: ~120.1 SPS, 1200 draws, 0 edits
+[50/60] e4 rep 5 768² w-offscreen: ~120.1 SPS, 1161 draws, 0 edits
+[51/60] e4 rep 5 768² main-direct: ~120.1 SPS, 1181 draws, 0 edits
+[52/60] e4 rep 5 1024² w-offscreen: ~114.1 SPS, 1140 draws, 0 edits
+[53/60] e4 rep 5 1024² main-direct: ~114.2 SPS, 1141 draws, 0 edits
+[54/60] e4 rep 5 1024² w-transfer: ~120.0 SPS, 1200 draws, 0 edits
+[55/60] e4 rep 5 1120² main-direct: ~97.0 SPS, 970 draws, 0 edits
+[56/60] e4 rep 5 1120² w-transfer: ~120.0 SPS, 1199 draws, 0 edits
+[57/60] e4 rep 5 1120² w-offscreen: ~97.2 SPS, 973 draws, 0 edits
+[58/60] e4 rep 5 2048² w-transfer: ~42.1 SPS, 421 draws, 0 edits
+[59/60] e4 rep 5 2048² w-offscreen: ~29.4 SPS, 294 draws, 0 edits
+[60/60] e4 rep 5 2048² main-direct: ~29.1 SPS, 290 draws, 0 edits
+saved results/bench-2026-11-18-m3max-v4/e4.json
+e4 exit 0
+== e6 Wed Nov 18 13:08:28 CET 2026
+[1/60] e6 rep 1 768² main-direct: ~120.1 SPS, 615 draws, 600 edits
+[2/60] e6 rep 1 768² w-transfer: ~120.1 SPS, 630 draws, 601 edits
+[3/60] e6 rep 1 768² w-offscreen: ~120.1 SPS, 595 draws, 601 edits
+[4/60] e6 rep 1 1024² w-transfer: ~120.0 SPS, 630 draws, 601 edits
+[5/60] e6 rep 1 1024² w-offscreen: ~105.0 SPS, 552 draws, 601 edits
+[6/60] e6 rep 1 1024² main-direct: ~109.4 SPS, 574 draws, 497 edits
+[7/60] e6 rep 1 1120² w-offscreen: ~89.1 SPS, 468 draws, 601 edits
+[8/60] e6 rep 1 1120² main-direct: ~92.9 SPS, 487 draws, 405 edits
+[9/60] e6 rep 1 1120² w-transfer: ~120.0 SPS, 630 draws, 601 edits
+[10/60] e6 rep 1 2048² main-direct: ~27.4 SPS, 144 draws, 275 edits
+[11/60] e6 rep 1 2048² w-transfer: ~41.8 SPS, 219 draws, 512 edits
+[12/60] e6 rep 1 2048² w-offscreen: ~28.3 SPS, 148 draws, 601 edits
+[13/60] e6 rep 2 768² w-transfer: ~120.1 SPS, 630 draws, 601 edits
+[14/60] e6 rep 2 768² w-offscreen: ~120.1 SPS, 606 draws, 601 edits
+[15/60] e6 rep 2 768² main-direct: ~120.1 SPS, 617 draws, 601 edits
+[16/60] e6 rep 2 1024² w-offscreen: ~109.2 SPS, 574 draws, 601 edits
+[17/60] e6 rep 2 1024² main-direct: ~108.2 SPS, 568 draws, 491 edits
+[18/60] e6 rep 2 1024² w-transfer: ~120.0 SPS, 630 draws, 601 edits
+[19/60] e6 rep 2 1120² main-direct: ~92.6 SPS, 486 draws, 404 edits
+[20/60] e6 rep 2 1120² w-transfer: ~120.0 SPS, 630 draws, 601 edits
+[21/60] e6 rep 2 1120² w-offscreen: ~93.2 SPS, 489 draws, 601 edits
+[22/60] e6 rep 2 2048² w-transfer: ~41.8 SPS, 219 draws, 494 edits
+[23/60] e6 rep 2 2048² w-offscreen: ~28.3 SPS, 148 draws, 601 edits
+[24/60] e6 rep 2 2048² main-direct: ~27.3 SPS, 143 draws, 274 edits
+[25/60] e6 rep 3 768² w-offscreen: ~120.1 SPS, 608 draws, 601 edits
+[26/60] e6 rep 3 768² main-direct: ~120.1 SPS, 613 draws, 601 edits
+[27/60] e6 rep 3 768² w-transfer: ~120.1 SPS, 630 draws, 601 edits
+[28/60] e6 rep 3 1024² main-direct: ~110.0 SPS, 578 draws, 504 edits
+[29/60] e6 rep 3 1024² w-transfer: ~120.0 SPS, 630 draws, 601 edits
+[30/60] e6 rep 3 1024² w-offscreen: ~108.7 SPS, 570 draws, 601 edits
+[31/60] e6 rep 3 1120² w-transfer: ~119.9 SPS, 629 draws, 601 edits
+[32/60] e6 rep 3 1120² w-offscreen: ~93.8 SPS, 492 draws, 601 edits
+[33/60] e6 rep 3 1120² main-direct: ~91.8 SPS, 482 draws, 379 edits
+[34/60] e6 rep 3 2048² w-offscreen: ~28.4 SPS, 148 draws, 601 edits
+[35/60] e6 rep 3 2048² main-direct: ~27.3 SPS, 143 draws, 272 edits
+[36/60] e6 rep 3 2048² w-transfer: ~41.8 SPS, 220 draws, 495 edits
+[37/60] e6 rep 4 768² main-direct: ~120.1 SPS, 614 draws, 601 edits
+[38/60] e6 rep 4 768² w-transfer: ~120.1 SPS, 630 draws, 601 edits
+[39/60] e6 rep 4 768² w-offscreen: ~120.1 SPS, 606 draws, 601 edits
+[40/60] e6 rep 4 1024² w-transfer: ~120.0 SPS, 630 draws, 601 edits
+[41/60] e6 rep 4 1024² w-offscreen: ~105.3 SPS, 553 draws, 601 edits
+[42/60] e6 rep 4 1024² main-direct: ~108.8 SPS, 571 draws, 505 edits
+[43/60] e6 rep 4 1120² w-offscreen: ~93.3 SPS, 490 draws, 601 edits
+[44/60] e6 rep 4 1120² main-direct: ~90.9 SPS, 477 draws, 394 edits
+[45/60] e6 rep 4 1120² w-transfer: ~120.0 SPS, 629 draws, 601 edits
+[46/60] e6 rep 4 2048² main-direct: ~27.9 SPS, 146 draws, 280 edits
+[47/60] e6 rep 4 2048² w-transfer: ~41.8 SPS, 219 draws, 501 edits
+[48/60] e6 rep 4 2048² w-offscreen: ~28.3 SPS, 148 draws, 601 edits
+[49/60] e6 rep 5 768² w-transfer: ~120.1 SPS, 630 draws, 601 edits
+[50/60] e6 rep 5 768² w-offscreen: ~120.1 SPS, 617 draws, 601 edits
+[51/60] e6 rep 5 768² main-direct: ~120.1 SPS, 624 draws, 600 edits
+[52/60] e6 rep 5 1024² w-offscreen: ~105.1 SPS, 551 draws, 601 edits
+[53/60] e6 rep 5 1024² main-direct: ~109.2 SPS, 574 draws, 483 edits
+[54/60] e6 rep 5 1024² w-transfer: ~120.0 SPS, 630 draws, 601 edits
+[55/60] e6 rep 5 1120² main-direct: ~92.6 SPS, 486 draws, 410 edits
+[56/60] e6 rep 5 1120² w-transfer: ~120.0 SPS, 630 draws, 601 edits
+[57/60] e6 rep 5 1120² w-offscreen: ~93.0 SPS, 488 draws, 601 edits
+[58/60] e6 rep 5 2048² w-transfer: ~41.8 SPS, 219 draws, 505 edits
+[59/60] e6 rep 5 2048² w-offscreen: ~28.2 SPS, 148 draws, 601 edits
+[60/60] e6 rep 5 2048² main-direct: ~27.4 SPS, 143 draws, 274 edits
+saved results/bench-2026-11-18-m3max-v4/e6.json
+e6 exit 0
+== coalesce Wed Nov 18 13:22:28 CET 2026
+coalesce rep 1 idle: 300 moves (median delay 0.8 ms), 31 downs (median 0.6 ms)
+coalesce rep 1 idle+awaited: 301 moves (median delay 4.8 ms)
+coalesce rep 1 raf: 300 moves (median delay 4.5 ms), 31 downs (median 0.6 ms)
+coalesce rep 1 busy: 173 moves (median delay 10.6 ms), 31 downs (median 14.0 ms)
+coalesce rep 1 main-direct: 300 moves (median delay 2.9 ms), 31 downs (median 0.6 ms)
+coalesce rep 1 w-transfer: 300 moves (median delay 1.6 ms), 31 downs (median 0.3 ms)
+coalesce rep 1 w-transfer+awaited: 301 moves (median delay 0.3 ms)
+coalesce rep 1 w-offscreen: 300 moves (median delay 0.4 ms), 31 downs (median 0.3 ms)
+coalesce rep 1 w-offscreen+awaited: 301 moves (median delay 5.0 ms)
+coalesce rep 2 w-offscreen: 300 moves (median delay 0.4 ms), 31 downs (median 0.4 ms)
+coalesce rep 2 w-offscreen+awaited: 301 moves (median delay 5.0 ms)
+coalesce rep 2 w-transfer: 300 moves (median delay 2.7 ms), 31 downs (median 0.4 ms)
+coalesce rep 2 w-transfer+awaited: 301 moves (median delay 0.3 ms)
+coalesce rep 2 main-direct: 300 moves (median delay 1.9 ms), 31 downs (median 0.4 ms)
+coalesce rep 2 busy: 171 moves (median delay 11.3 ms), 31 downs (median 14.1 ms)
+coalesce rep 2 raf: 300 moves (median delay 5.0 ms), 31 downs (median 0.5 ms)
+coalesce rep 2 idle: 300 moves (median delay 0.8 ms), 31 downs (median 0.6 ms)
+coalesce rep 2 idle+awaited: 301 moves (median delay 3.0 ms)
+saved results/bench-2026-11-18-m3max-v4/coalesce.json
+coalesce exit 0
+== done Wed Nov 18 13:26:40 CET 2026
